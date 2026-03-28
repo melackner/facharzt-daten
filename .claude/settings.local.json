@@ -3,7 +3,12 @@
     "allow": [
       "Bash(python:*)",
       "Bash(C:/Users/melil/Documents/Coding/facharzt-daten/facharzt-daten/.venv/Scripts/pip.exe install rapidfuzz)",
-      "Bash(C:/Users/melil/Documents/Coding/facharzt-daten/facharzt-daten/.venv/Scripts/python.exe:*)"
+      "Bash(C:/Users/melil/Documents/Coding/facharzt-daten/facharzt-daten/.venv/Scripts/python.exe:*)",
+      "Bash(bash \"C:/Users/melil/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.6/skills/brainstorming/scripts/start-server.sh\" --project-dir \"C:/Users/melil/Documents/Coding/facharzt-daten/facharzt-daten\")",
+      "Bash(npm install:*)",
+      "Bash(npx playwright:*)",
+      "Bash(pip install:*)",
+      "Bash(npx vitest:*)"
     ]
   }
 }
