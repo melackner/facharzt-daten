@@ -107,7 +107,7 @@ def build_site_html(payload, js_bundle, template_path=TEMPLATE_PATH, output_path
 
 
 if __name__ == "__main__":
-    print("Loading data…")
+    print("Loading data...")
     facharzt = load_facharzt_data()
     zusatz = load_zusatz_data()
     print(f"  Facharzt rows: {len(facharzt)}")
@@ -115,4 +115,4 @@ if __name__ == "__main__":
     payload = build_payload(facharzt, zusatz)
     js_bundle = bundle_js()
     build_site_html(payload, js_bundle)
-    print(f"Site built → {OUTPUT_PATH}")
+    print(f"Site built -> {OUTPUT_PATH}")

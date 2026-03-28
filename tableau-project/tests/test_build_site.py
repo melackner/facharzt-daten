@@ -217,3 +217,34 @@ def test_build_site_html_embeds_valid_json(tmp_path):
     assert m is not None
     parsed = jsonlib.loads(m.group(1))
     assert parsed["facharzt"][0]["name"] == "Müller & Söhne"
+
+
+def test_full_build_produces_valid_html(tmp_path, monkeypatch):
+    """End-to-end: build_site_html produces an HTML file with embedded data."""
+    import json as jsonlib
+    import re as relib
+    from build_site import build_site_html
+
+    template = tmp_path / "template.html"
+    template.write_text(
+        "<!DOCTYPE html><html><script>const DATA = __DATA__;</script>"
+        "<script>__JS__</script></html>",
+        encoding="utf-8",
+    )
+    output = tmp_path / "index.html"
+    payload = {
+        "facharzt": [{"name": "Test", "chamber": "NW", "counts": {"2024": 5}, "total": 5, "trend": "up"}],
+        "zusatz": [],
+        "years": [2024],
+        "chambers": ["NW"],
+    }
+    build_site_html(payload, "function init(){}", template, output)
+
+    content = output.read_text(encoding="utf-8")
+    assert "<!DOCTYPE html>" in content
+    m = relib.search(r'const DATA = (.+?);', content, relib.DOTALL)
+    assert m is not None
+    data = jsonlib.loads(m.group(1))
+    assert data["facharzt"][0]["name"] == "Test"
+    assert data["chambers"] == ["NW"]
+    assert "function init(){}" in content
