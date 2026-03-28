@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(C:/Users/melil/Documents/Coding/facharzt-daten/facharzt-daten/.venv/Scripts/pip.exe install rapidfuzz)",
+      "Bash(C:/Users/melil/Documents/Coding/facharzt-daten/facharzt-daten/.venv/Scripts/python.exe:*)"
+    ]
+  }
+}

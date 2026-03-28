@@ -1,0 +1,63 @@
+Facharztbezeichnung,NW,NB,SB,SW
+Allgemeinmedizin,70,71,61,47
+Anästhesiologie,42,68,29,48
+Arbeitsmedizin,17,4,3,2
+Augenheilkunde,16,15,10,16
+Allgemeinchirurgie,10,15,6,9
+Gefäßchirurgie,6,4,3,1
+Herzchirurgie,2,1,1,0
+Kinderchirurgie,2,2,0,2
+Orthopädie,0,0,0,1
+Orthopädie und Unfallchirurgie,56,31,31,20
+Plastische und Ästhetische Chirurgie,2,1,6,1
+Thoraxchirurgie,1,1,1,0
+Visceralchirurgie,0,2,1,0
+Viszeralchirurgie,15,27,8,8
+Frauenheilkunde und Geburtshilfe,35,29,29,19
+SP Gynäkologische Endokrinologie und Reproduktionsmedizin,1,3,0,1
+SP Gynäkologische Onkologie,2,2,1,1
+SP Spezielle Geburtshilfe und Perinatalmedizin,3,1,0,1
+Hals-Nasen-Ohrenheilkunde,8,14,3,7
+"Sprach-, Stimm- und kindliche Hörstörungen",1,0,0,0
+Haut- und Geschlechtskrankheiten,7,5,5,12
+Hygiene und Umweltmedizin,0,1,3,0
+Innere Medizin,92,61,56,22
+Innere Medizin u. Endokrinologie u. Diabetologie,2,3,0,6
+Innere Medizin und Angiologie,0,1,0,0
+Innere Medizin und Gastroenterologie,5,4,4,6
+Innere Medizin und Hämatologie und Onkologie,5,6,5,5
+Innere Medizin und Kardiologie,20,26,15,5
+Innere Medizin und Nephrologie,3,7,3,3
+Innere Medizin und Pneumologie,6,8,4,1
+Innere Medizin und Rheumatologie,1,3,1,0
+Innere Medizin und SP Hämatologie u. Onkologie,1,0,0,0
+Kinder- und Jugendmedizin,31,23,15,21
+SP Kinderkardiologie,0,1,2,1
+SP Neonatologie,5,4,4,2
+SP Kinder-Hämatologie und -Onkologie,1,2,1,0
+SP Neuropädiatrie,3,4,2,4
+TG Kinderkardiologie,0,1,0,0
+Kinder- und Jugendpsychiatrie u. -psychotherapie,4,5,5,1
+Laboratoriumsmedizin,2,2,0,2
+"Mikrobiologie, Virologie u. Infektionsepidemiologie",0,0,1,1
+Mund-Kiefer-Gesichtschirurgie,3,3,2,2
+Neurochirurgie,4,3,4,3
+Neurologie,22,13,12,15
+Nuklearmedizin,0,1,1,0
+Öffentliches Gesundheitswesen,1,2,0,5
+Pathologie,3,4,3,3
+Klinische Pharmakologie,0,1,0,1
+Physikalische und Rehabilitative Medizin,1,4,5,5
+Physiologie,0,1,0,0
+Psychiatrie und Psychotherapie,16,24,23,13
+SP Forensische Psychiatrie,0,1,0,0
+Psychosomatische Medizin und Psychotherapie,5,5,5,5
+Radiologie,14,30,17,16
+SP Neuroradiologie,0,5,1,3
+SP Kinderradiologie,1,0,0,0
+TG Neuroradiologie,1,0,0,0
+TG Kinderradiologie,0,1,0,0
+Rechtsmedizin,0,0,0,1
+Strahlentherapie,1,9,3,0
+Transfusionsmedizin,0,1,0,1
+Urologie,10,6,7,8

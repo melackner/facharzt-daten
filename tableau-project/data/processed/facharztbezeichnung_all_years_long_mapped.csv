@@ -1,0 +1,1489 @@
+year,original_name,canonical_name,chamber,count,source_file
+2019,Allgemeinmedizin,Allgemeinmedizin,NW,70,facharztbezeichnung19.csv
+2019,Anästhesiologie,Anästhesiologie,NW,42,facharztbezeichnung19.csv
+2019,Arbeitsmedizin,Arbeitsmedizin,NW,17,facharztbezeichnung19.csv
+2019,Augenheilkunde,Augenheilkunde,NW,16,facharztbezeichnung19.csv
+2019,Allgemeinchirurgie,Allgemeinchirurgie,NW,10,facharztbezeichnung19.csv
+2019,Gefäßchirurgie,Gefäßchirurgie,NW,6,facharztbezeichnung19.csv
+2019,Herzchirurgie,Herzchirurgie,NW,2,facharztbezeichnung19.csv
+2019,Kinderchirurgie,Kinderchirurgie,NW,2,facharztbezeichnung19.csv
+2019,Orthopädie,Orthopädie,NW,0,facharztbezeichnung19.csv
+2019,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NW,56,facharztbezeichnung19.csv
+2019,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NW,2,facharztbezeichnung19.csv
+2019,Thoraxchirurgie,Thoraxchirurgie,NW,1,facharztbezeichnung19.csv
+2019,Visceralchirurgie,Viszeralchirurgie,NW,0,facharztbezeichnung19.csv
+2019,Viszeralchirurgie,Viszeralchirurgie,NW,15,facharztbezeichnung19.csv
+2019,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NW,35,facharztbezeichnung19.csv
+2019,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NW,1,facharztbezeichnung19.csv
+2019,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NW,2,facharztbezeichnung19.csv
+2019,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NW,3,facharztbezeichnung19.csv
+2019,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NW,8,facharztbezeichnung19.csv
+2019,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NW,1,facharztbezeichnung19.csv
+2019,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NW,7,facharztbezeichnung19.csv
+2019,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,NW,0,facharztbezeichnung19.csv
+2019,Innere Medizin,Innere Medizin,NW,92,facharztbezeichnung19.csv
+2019,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NW,2,facharztbezeichnung19.csv
+2019,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NW,0,facharztbezeichnung19.csv
+2019,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NW,5,facharztbezeichnung19.csv
+2019,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NW,5,facharztbezeichnung19.csv
+2019,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NW,20,facharztbezeichnung19.csv
+2019,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NW,3,facharztbezeichnung19.csv
+2019,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NW,6,facharztbezeichnung19.csv
+2019,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NW,1,facharztbezeichnung19.csv
+2019,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,NW,1,facharztbezeichnung19.csv
+2019,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NW,31,facharztbezeichnung19.csv
+2019,SP Kinderkardiologie,SP Kinderkardiologie,NW,0,facharztbezeichnung19.csv
+2019,SP Neonatologie,SP Neonatologie,NW,5,facharztbezeichnung19.csv
+2019,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NW,1,facharztbezeichnung19.csv
+2019,SP Neuropädiatrie,SP Neuropädiatrie,NW,3,facharztbezeichnung19.csv
+2019,TG Kinderkardiologie,TG Kinderkardiologie,NW,0,facharztbezeichnung19.csv
+2019,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NW,4,facharztbezeichnung19.csv
+2019,Laboratoriumsmedizin,Laboratoriumsmedizin,NW,2,facharztbezeichnung19.csv
+2019,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NW,0,facharztbezeichnung19.csv
+2019,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NW,3,facharztbezeichnung19.csv
+2019,Neurochirurgie,Neurochirurgie,NW,4,facharztbezeichnung19.csv
+2019,Neurologie,Neurologie,NW,22,facharztbezeichnung19.csv
+2019,Nuklearmedizin,Nuklearmedizin,NW,0,facharztbezeichnung19.csv
+2019,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NW,1,facharztbezeichnung19.csv
+2019,Pathologie,Pathologie,NW,3,facharztbezeichnung19.csv
+2019,Klinische Pharmakologie,Klinische Pharmakologie,NW,0,facharztbezeichnung19.csv
+2019,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NW,1,facharztbezeichnung19.csv
+2019,Physiologie,Physiologie,NW,0,facharztbezeichnung19.csv
+2019,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NW,16,facharztbezeichnung19.csv
+2019,SP Forensische Psychiatrie,SP Forensische Psychiatrie,NW,0,facharztbezeichnung19.csv
+2019,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NW,5,facharztbezeichnung19.csv
+2019,Radiologie,Radiologie,NW,14,facharztbezeichnung19.csv
+2019,SP Neuroradiologie,SP Neuroradiologie,NW,0,facharztbezeichnung19.csv
+2019,SP Kinderradiologie,SP Kinderradiologie,NW,1,facharztbezeichnung19.csv
+2019,TG Neuroradiologie,TG Neuroradiologie,NW,1,facharztbezeichnung19.csv
+2019,TG Kinderradiologie,TG Kinderradiologie,NW,0,facharztbezeichnung19.csv
+2019,Rechtsmedizin,Rechtsmedizin,NW,0,facharztbezeichnung19.csv
+2019,Strahlentherapie,Strahlentherapie,NW,1,facharztbezeichnung19.csv
+2019,Transfusionsmedizin,Transfusionsmedizin,NW,0,facharztbezeichnung19.csv
+2019,Urologie,Urologie,NW,10,facharztbezeichnung19.csv
+2019,Allgemeinmedizin,Allgemeinmedizin,NB,71,facharztbezeichnung19.csv
+2019,Anästhesiologie,Anästhesiologie,NB,68,facharztbezeichnung19.csv
+2019,Arbeitsmedizin,Arbeitsmedizin,NB,4,facharztbezeichnung19.csv
+2019,Augenheilkunde,Augenheilkunde,NB,15,facharztbezeichnung19.csv
+2019,Allgemeinchirurgie,Allgemeinchirurgie,NB,15,facharztbezeichnung19.csv
+2019,Gefäßchirurgie,Gefäßchirurgie,NB,4,facharztbezeichnung19.csv
+2019,Herzchirurgie,Herzchirurgie,NB,1,facharztbezeichnung19.csv
+2019,Kinderchirurgie,Kinderchirurgie,NB,2,facharztbezeichnung19.csv
+2019,Orthopädie,Orthopädie,NB,0,facharztbezeichnung19.csv
+2019,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NB,31,facharztbezeichnung19.csv
+2019,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NB,1,facharztbezeichnung19.csv
+2019,Thoraxchirurgie,Thoraxchirurgie,NB,1,facharztbezeichnung19.csv
+2019,Visceralchirurgie,Viszeralchirurgie,NB,2,facharztbezeichnung19.csv
+2019,Viszeralchirurgie,Viszeralchirurgie,NB,27,facharztbezeichnung19.csv
+2019,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NB,29,facharztbezeichnung19.csv
+2019,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NB,3,facharztbezeichnung19.csv
+2019,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NB,2,facharztbezeichnung19.csv
+2019,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NB,1,facharztbezeichnung19.csv
+2019,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NB,14,facharztbezeichnung19.csv
+2019,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NB,0,facharztbezeichnung19.csv
+2019,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NB,5,facharztbezeichnung19.csv
+2019,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,NB,1,facharztbezeichnung19.csv
+2019,Innere Medizin,Innere Medizin,NB,61,facharztbezeichnung19.csv
+2019,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NB,3,facharztbezeichnung19.csv
+2019,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NB,1,facharztbezeichnung19.csv
+2019,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NB,4,facharztbezeichnung19.csv
+2019,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NB,6,facharztbezeichnung19.csv
+2019,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NB,26,facharztbezeichnung19.csv
+2019,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NB,7,facharztbezeichnung19.csv
+2019,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NB,8,facharztbezeichnung19.csv
+2019,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NB,3,facharztbezeichnung19.csv
+2019,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,NB,0,facharztbezeichnung19.csv
+2019,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NB,23,facharztbezeichnung19.csv
+2019,SP Kinderkardiologie,SP Kinderkardiologie,NB,1,facharztbezeichnung19.csv
+2019,SP Neonatologie,SP Neonatologie,NB,4,facharztbezeichnung19.csv
+2019,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NB,2,facharztbezeichnung19.csv
+2019,SP Neuropädiatrie,SP Neuropädiatrie,NB,4,facharztbezeichnung19.csv
+2019,TG Kinderkardiologie,TG Kinderkardiologie,NB,1,facharztbezeichnung19.csv
+2019,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NB,5,facharztbezeichnung19.csv
+2019,Laboratoriumsmedizin,Laboratoriumsmedizin,NB,2,facharztbezeichnung19.csv
+2019,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NB,0,facharztbezeichnung19.csv
+2019,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NB,3,facharztbezeichnung19.csv
+2019,Neurochirurgie,Neurochirurgie,NB,3,facharztbezeichnung19.csv
+2019,Neurologie,Neurologie,NB,13,facharztbezeichnung19.csv
+2019,Nuklearmedizin,Nuklearmedizin,NB,1,facharztbezeichnung19.csv
+2019,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NB,2,facharztbezeichnung19.csv
+2019,Pathologie,Pathologie,NB,4,facharztbezeichnung19.csv
+2019,Klinische Pharmakologie,Klinische Pharmakologie,NB,1,facharztbezeichnung19.csv
+2019,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NB,4,facharztbezeichnung19.csv
+2019,Physiologie,Physiologie,NB,1,facharztbezeichnung19.csv
+2019,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NB,24,facharztbezeichnung19.csv
+2019,SP Forensische Psychiatrie,SP Forensische Psychiatrie,NB,1,facharztbezeichnung19.csv
+2019,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NB,5,facharztbezeichnung19.csv
+2019,Radiologie,Radiologie,NB,30,facharztbezeichnung19.csv
+2019,SP Neuroradiologie,SP Neuroradiologie,NB,5,facharztbezeichnung19.csv
+2019,SP Kinderradiologie,SP Kinderradiologie,NB,0,facharztbezeichnung19.csv
+2019,TG Neuroradiologie,TG Neuroradiologie,NB,0,facharztbezeichnung19.csv
+2019,TG Kinderradiologie,TG Kinderradiologie,NB,1,facharztbezeichnung19.csv
+2019,Rechtsmedizin,Rechtsmedizin,NB,0,facharztbezeichnung19.csv
+2019,Strahlentherapie,Strahlentherapie,NB,9,facharztbezeichnung19.csv
+2019,Transfusionsmedizin,Transfusionsmedizin,NB,1,facharztbezeichnung19.csv
+2019,Urologie,Urologie,NB,6,facharztbezeichnung19.csv
+2019,Allgemeinmedizin,Allgemeinmedizin,SB,61,facharztbezeichnung19.csv
+2019,Anästhesiologie,Anästhesiologie,SB,29,facharztbezeichnung19.csv
+2019,Arbeitsmedizin,Arbeitsmedizin,SB,3,facharztbezeichnung19.csv
+2019,Augenheilkunde,Augenheilkunde,SB,10,facharztbezeichnung19.csv
+2019,Allgemeinchirurgie,Allgemeinchirurgie,SB,6,facharztbezeichnung19.csv
+2019,Gefäßchirurgie,Gefäßchirurgie,SB,3,facharztbezeichnung19.csv
+2019,Herzchirurgie,Herzchirurgie,SB,1,facharztbezeichnung19.csv
+2019,Kinderchirurgie,Kinderchirurgie,SB,0,facharztbezeichnung19.csv
+2019,Orthopädie,Orthopädie,SB,0,facharztbezeichnung19.csv
+2019,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SB,31,facharztbezeichnung19.csv
+2019,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SB,6,facharztbezeichnung19.csv
+2019,Thoraxchirurgie,Thoraxchirurgie,SB,1,facharztbezeichnung19.csv
+2019,Visceralchirurgie,Viszeralchirurgie,SB,1,facharztbezeichnung19.csv
+2019,Viszeralchirurgie,Viszeralchirurgie,SB,8,facharztbezeichnung19.csv
+2019,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SB,29,facharztbezeichnung19.csv
+2019,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SB,0,facharztbezeichnung19.csv
+2019,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SB,1,facharztbezeichnung19.csv
+2019,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SB,0,facharztbezeichnung19.csv
+2019,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SB,3,facharztbezeichnung19.csv
+2019,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SB,0,facharztbezeichnung19.csv
+2019,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SB,5,facharztbezeichnung19.csv
+2019,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,SB,3,facharztbezeichnung19.csv
+2019,Innere Medizin,Innere Medizin,SB,56,facharztbezeichnung19.csv
+2019,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SB,0,facharztbezeichnung19.csv
+2019,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SB,0,facharztbezeichnung19.csv
+2019,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SB,4,facharztbezeichnung19.csv
+2019,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SB,5,facharztbezeichnung19.csv
+2019,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SB,15,facharztbezeichnung19.csv
+2019,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SB,3,facharztbezeichnung19.csv
+2019,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SB,4,facharztbezeichnung19.csv
+2019,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SB,1,facharztbezeichnung19.csv
+2019,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,SB,0,facharztbezeichnung19.csv
+2019,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SB,15,facharztbezeichnung19.csv
+2019,SP Kinderkardiologie,SP Kinderkardiologie,SB,2,facharztbezeichnung19.csv
+2019,SP Neonatologie,SP Neonatologie,SB,4,facharztbezeichnung19.csv
+2019,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SB,1,facharztbezeichnung19.csv
+2019,SP Neuropädiatrie,SP Neuropädiatrie,SB,2,facharztbezeichnung19.csv
+2019,TG Kinderkardiologie,TG Kinderkardiologie,SB,0,facharztbezeichnung19.csv
+2019,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SB,5,facharztbezeichnung19.csv
+2019,Laboratoriumsmedizin,Laboratoriumsmedizin,SB,0,facharztbezeichnung19.csv
+2019,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SB,1,facharztbezeichnung19.csv
+2019,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SB,2,facharztbezeichnung19.csv
+2019,Neurochirurgie,Neurochirurgie,SB,4,facharztbezeichnung19.csv
+2019,Neurologie,Neurologie,SB,12,facharztbezeichnung19.csv
+2019,Nuklearmedizin,Nuklearmedizin,SB,1,facharztbezeichnung19.csv
+2019,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SB,0,facharztbezeichnung19.csv
+2019,Pathologie,Pathologie,SB,3,facharztbezeichnung19.csv
+2019,Klinische Pharmakologie,Klinische Pharmakologie,SB,0,facharztbezeichnung19.csv
+2019,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SB,5,facharztbezeichnung19.csv
+2019,Physiologie,Physiologie,SB,0,facharztbezeichnung19.csv
+2019,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SB,23,facharztbezeichnung19.csv
+2019,SP Forensische Psychiatrie,SP Forensische Psychiatrie,SB,0,facharztbezeichnung19.csv
+2019,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SB,5,facharztbezeichnung19.csv
+2019,Radiologie,Radiologie,SB,17,facharztbezeichnung19.csv
+2019,SP Neuroradiologie,SP Neuroradiologie,SB,1,facharztbezeichnung19.csv
+2019,SP Kinderradiologie,SP Kinderradiologie,SB,0,facharztbezeichnung19.csv
+2019,TG Neuroradiologie,TG Neuroradiologie,SB,0,facharztbezeichnung19.csv
+2019,TG Kinderradiologie,TG Kinderradiologie,SB,0,facharztbezeichnung19.csv
+2019,Rechtsmedizin,Rechtsmedizin,SB,0,facharztbezeichnung19.csv
+2019,Strahlentherapie,Strahlentherapie,SB,3,facharztbezeichnung19.csv
+2019,Transfusionsmedizin,Transfusionsmedizin,SB,0,facharztbezeichnung19.csv
+2019,Urologie,Urologie,SB,7,facharztbezeichnung19.csv
+2019,Allgemeinmedizin,Allgemeinmedizin,SW,47,facharztbezeichnung19.csv
+2019,Anästhesiologie,Anästhesiologie,SW,48,facharztbezeichnung19.csv
+2019,Arbeitsmedizin,Arbeitsmedizin,SW,2,facharztbezeichnung19.csv
+2019,Augenheilkunde,Augenheilkunde,SW,16,facharztbezeichnung19.csv
+2019,Allgemeinchirurgie,Allgemeinchirurgie,SW,9,facharztbezeichnung19.csv
+2019,Gefäßchirurgie,Gefäßchirurgie,SW,1,facharztbezeichnung19.csv
+2019,Herzchirurgie,Herzchirurgie,SW,0,facharztbezeichnung19.csv
+2019,Kinderchirurgie,Kinderchirurgie,SW,2,facharztbezeichnung19.csv
+2019,Orthopädie,Orthopädie,SW,1,facharztbezeichnung19.csv
+2019,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SW,20,facharztbezeichnung19.csv
+2019,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SW,1,facharztbezeichnung19.csv
+2019,Thoraxchirurgie,Thoraxchirurgie,SW,0,facharztbezeichnung19.csv
+2019,Visceralchirurgie,Viszeralchirurgie,SW,0,facharztbezeichnung19.csv
+2019,Viszeralchirurgie,Viszeralchirurgie,SW,8,facharztbezeichnung19.csv
+2019,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SW,19,facharztbezeichnung19.csv
+2019,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SW,1,facharztbezeichnung19.csv
+2019,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SW,1,facharztbezeichnung19.csv
+2019,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SW,1,facharztbezeichnung19.csv
+2019,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SW,7,facharztbezeichnung19.csv
+2019,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SW,0,facharztbezeichnung19.csv
+2019,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SW,12,facharztbezeichnung19.csv
+2019,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,SW,0,facharztbezeichnung19.csv
+2019,Innere Medizin,Innere Medizin,SW,22,facharztbezeichnung19.csv
+2019,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SW,6,facharztbezeichnung19.csv
+2019,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SW,0,facharztbezeichnung19.csv
+2019,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SW,6,facharztbezeichnung19.csv
+2019,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SW,5,facharztbezeichnung19.csv
+2019,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SW,5,facharztbezeichnung19.csv
+2019,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SW,3,facharztbezeichnung19.csv
+2019,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SW,1,facharztbezeichnung19.csv
+2019,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SW,0,facharztbezeichnung19.csv
+2019,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,SW,0,facharztbezeichnung19.csv
+2019,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SW,21,facharztbezeichnung19.csv
+2019,SP Kinderkardiologie,SP Kinderkardiologie,SW,1,facharztbezeichnung19.csv
+2019,SP Neonatologie,SP Neonatologie,SW,2,facharztbezeichnung19.csv
+2019,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SW,0,facharztbezeichnung19.csv
+2019,SP Neuropädiatrie,SP Neuropädiatrie,SW,4,facharztbezeichnung19.csv
+2019,TG Kinderkardiologie,TG Kinderkardiologie,SW,0,facharztbezeichnung19.csv
+2019,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SW,1,facharztbezeichnung19.csv
+2019,Laboratoriumsmedizin,Laboratoriumsmedizin,SW,2,facharztbezeichnung19.csv
+2019,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SW,1,facharztbezeichnung19.csv
+2019,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SW,2,facharztbezeichnung19.csv
+2019,Neurochirurgie,Neurochirurgie,SW,3,facharztbezeichnung19.csv
+2019,Neurologie,Neurologie,SW,15,facharztbezeichnung19.csv
+2019,Nuklearmedizin,Nuklearmedizin,SW,0,facharztbezeichnung19.csv
+2019,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SW,5,facharztbezeichnung19.csv
+2019,Pathologie,Pathologie,SW,3,facharztbezeichnung19.csv
+2019,Klinische Pharmakologie,Klinische Pharmakologie,SW,1,facharztbezeichnung19.csv
+2019,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SW,5,facharztbezeichnung19.csv
+2019,Physiologie,Physiologie,SW,0,facharztbezeichnung19.csv
+2019,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SW,13,facharztbezeichnung19.csv
+2019,SP Forensische Psychiatrie,SP Forensische Psychiatrie,SW,0,facharztbezeichnung19.csv
+2019,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SW,5,facharztbezeichnung19.csv
+2019,Radiologie,Radiologie,SW,16,facharztbezeichnung19.csv
+2019,SP Neuroradiologie,SP Neuroradiologie,SW,3,facharztbezeichnung19.csv
+2019,SP Kinderradiologie,SP Kinderradiologie,SW,0,facharztbezeichnung19.csv
+2019,TG Neuroradiologie,TG Neuroradiologie,SW,0,facharztbezeichnung19.csv
+2019,TG Kinderradiologie,TG Kinderradiologie,SW,0,facharztbezeichnung19.csv
+2019,Rechtsmedizin,Rechtsmedizin,SW,1,facharztbezeichnung19.csv
+2019,Strahlentherapie,Strahlentherapie,SW,0,facharztbezeichnung19.csv
+2019,Transfusionsmedizin,Transfusionsmedizin,SW,1,facharztbezeichnung19.csv
+2019,Urologie,Urologie,SW,8,facharztbezeichnung19.csv
+2020,Allgemeinmedizin,Allgemeinmedizin,NW,75,facharztbezeichnung20.csv
+2020,Anästhesiologie,Anästhesiologie,NW,59,facharztbezeichnung20.csv
+2020,Arbeitsmedizin,Arbeitsmedizin,NW,12,facharztbezeichnung20.csv
+2020,Augenheilkunde,Augenheilkunde,NW,13,facharztbezeichnung20.csv
+2020,Allgemeinchirurgie,Allgemeinchirurgie,NW,10,facharztbezeichnung20.csv
+2020,Gefäßchirurgie,Gefäßchirurgie,NW,10,facharztbezeichnung20.csv
+2020,Herzchirurgie,Herzchirurgie,NW,2,facharztbezeichnung20.csv
+2020,Kinderchirurgie,Kinderchirurgie,NW,2,facharztbezeichnung20.csv
+2020,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NW,53,facharztbezeichnung20.csv
+2020,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NW,5,facharztbezeichnung20.csv
+2020,Thoraxchirurgie,Thoraxchirurgie,NW,1,facharztbezeichnung20.csv
+2020,Visceralchirurgie,Viszeralchirurgie,NW,0,facharztbezeichnung20.csv
+2020,Viszeralchirurgie,Viszeralchirurgie,NW,30,facharztbezeichnung20.csv
+2020,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NW,38,facharztbezeichnung20.csv
+2020,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NW,0,facharztbezeichnung20.csv
+2020,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NW,1,facharztbezeichnung20.csv
+2020,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NW,0,facharztbezeichnung20.csv
+2020,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NW,9,facharztbezeichnung20.csv
+2020,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NW,0,facharztbezeichnung20.csv
+2020,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NW,9,facharztbezeichnung20.csv
+2020,Humangenetik,Humangenetik,NW,0,facharztbezeichnung20.csv
+2020,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,NW,1,facharztbezeichnung20.csv
+2020,Innere Medizin,Innere Medizin,NW,104,facharztbezeichnung20.csv
+2020,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NW,2,facharztbezeichnung20.csv
+2020,Innere Medizin u. SP Endokrinologie u. Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,NW,1,facharztbezeichnung20.csv
+2020,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NW,0,facharztbezeichnung20.csv
+2020,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NW,8,facharztbezeichnung20.csv
+2020,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NW,6,facharztbezeichnung20.csv
+2020,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NW,20,facharztbezeichnung20.csv
+2020,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NW,1,facharztbezeichnung20.csv
+2020,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NW,7,facharztbezeichnung20.csv
+2020,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NW,2,facharztbezeichnung20.csv
+2020,Innere Medizin und SP Angiologie,Innere Medizin und SP Angiologie,NW,0,facharztbezeichnung20.csv
+2020,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,NW,0,facharztbezeichnung20.csv
+2020,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NW,30,facharztbezeichnung20.csv
+2020,SP Kinderkardiologie,SP Kinderkardiologie,NW,4,facharztbezeichnung20.csv
+2020,SP Neonatologie,SP Neonatologie,NW,9,facharztbezeichnung20.csv
+2020,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NW,0,facharztbezeichnung20.csv
+2020,SP Neuropädiatrie,SP Neuropädiatrie,NW,2,facharztbezeichnung20.csv
+2020,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NW,9,facharztbezeichnung20.csv
+2020,Laboratoriumsmedizin,Laboratoriumsmedizin,NW,0,facharztbezeichnung20.csv
+2020,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NW,1,facharztbezeichnung20.csv
+2020,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NW,6,facharztbezeichnung20.csv
+2020,Neurochirurgie,Neurochirurgie,NW,1,facharztbezeichnung20.csv
+2020,Neurologie,Neurologie,NW,16,facharztbezeichnung20.csv
+2020,Nuklearmedizin,Nuklearmedizin,NW,0,facharztbezeichnung20.csv
+2020,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NW,1,facharztbezeichnung20.csv
+2020,Neuropathologie,Neuropathologie,NW,0,facharztbezeichnung20.csv
+2020,Pathologie,Pathologie,NW,1,facharztbezeichnung20.csv
+2020,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NW,2,facharztbezeichnung20.csv
+2020,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NW,24,facharztbezeichnung20.csv
+2020,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NW,7,facharztbezeichnung20.csv
+2020,Radiologie,Radiologie,NW,20,facharztbezeichnung20.csv
+2020,SP Neuroradiologie,SP Neuroradiologie,NW,3,facharztbezeichnung20.csv
+2020,Rechtsmedizin,Rechtsmedizin,NW,0,facharztbezeichnung20.csv
+2020,Strahlentherapie,Strahlentherapie,NW,3,facharztbezeichnung20.csv
+2020,Transfusionsmedizin,Transfusionsmedizin,NW,0,facharztbezeichnung20.csv
+2020,Urologie,Urologie,NW,14,facharztbezeichnung20.csv
+2020,Allgemeinmedizin,Allgemeinmedizin,NB,45,facharztbezeichnung20.csv
+2020,Anästhesiologie,Anästhesiologie,NB,38,facharztbezeichnung20.csv
+2020,Arbeitsmedizin,Arbeitsmedizin,NB,7,facharztbezeichnung20.csv
+2020,Augenheilkunde,Augenheilkunde,NB,7,facharztbezeichnung20.csv
+2020,Allgemeinchirurgie,Allgemeinchirurgie,NB,12,facharztbezeichnung20.csv
+2020,Gefäßchirurgie,Gefäßchirurgie,NB,2,facharztbezeichnung20.csv
+2020,Herzchirurgie,Herzchirurgie,NB,1,facharztbezeichnung20.csv
+2020,Kinderchirurgie,Kinderchirurgie,NB,1,facharztbezeichnung20.csv
+2020,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NB,24,facharztbezeichnung20.csv
+2020,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NB,0,facharztbezeichnung20.csv
+2020,Thoraxchirurgie,Thoraxchirurgie,NB,1,facharztbezeichnung20.csv
+2020,Visceralchirurgie,Viszeralchirurgie,NB,0,facharztbezeichnung20.csv
+2020,Viszeralchirurgie,Viszeralchirurgie,NB,14,facharztbezeichnung20.csv
+2020,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NB,26,facharztbezeichnung20.csv
+2020,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NB,1,facharztbezeichnung20.csv
+2020,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NB,4,facharztbezeichnung20.csv
+2020,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NB,4,facharztbezeichnung20.csv
+2020,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NB,8,facharztbezeichnung20.csv
+2020,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NB,3,facharztbezeichnung20.csv
+2020,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NB,12,facharztbezeichnung20.csv
+2020,Humangenetik,Humangenetik,NB,2,facharztbezeichnung20.csv
+2020,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,NB,0,facharztbezeichnung20.csv
+2020,Innere Medizin,Innere Medizin,NB,62,facharztbezeichnung20.csv
+2020,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NB,4,facharztbezeichnung20.csv
+2020,Innere Medizin u. SP Endokrinologie u. Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,NB,0,facharztbezeichnung20.csv
+2020,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NB,2,facharztbezeichnung20.csv
+2020,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NB,11,facharztbezeichnung20.csv
+2020,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NB,11,facharztbezeichnung20.csv
+2020,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NB,10,facharztbezeichnung20.csv
+2020,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NB,6,facharztbezeichnung20.csv
+2020,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NB,5,facharztbezeichnung20.csv
+2020,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NB,4,facharztbezeichnung20.csv
+2020,Innere Medizin und SP Angiologie,Innere Medizin und SP Angiologie,NB,0,facharztbezeichnung20.csv
+2020,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,NB,0,facharztbezeichnung20.csv
+2020,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NB,26,facharztbezeichnung20.csv
+2020,SP Kinderkardiologie,SP Kinderkardiologie,NB,1,facharztbezeichnung20.csv
+2020,SP Neonatologie,SP Neonatologie,NB,4,facharztbezeichnung20.csv
+2020,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NB,1,facharztbezeichnung20.csv
+2020,SP Neuropädiatrie,SP Neuropädiatrie,NB,1,facharztbezeichnung20.csv
+2020,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NB,5,facharztbezeichnung20.csv
+2020,Laboratoriumsmedizin,Laboratoriumsmedizin,NB,1,facharztbezeichnung20.csv
+2020,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NB,4,facharztbezeichnung20.csv
+2020,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NB,3,facharztbezeichnung20.csv
+2020,Neurochirurgie,Neurochirurgie,NB,5,facharztbezeichnung20.csv
+2020,Neurologie,Neurologie,NB,11,facharztbezeichnung20.csv
+2020,Nuklearmedizin,Nuklearmedizin,NB,3,facharztbezeichnung20.csv
+2020,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NB,2,facharztbezeichnung20.csv
+2020,Neuropathologie,Neuropathologie,NB,2,facharztbezeichnung20.csv
+2020,Pathologie,Pathologie,NB,2,facharztbezeichnung20.csv
+2020,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NB,4,facharztbezeichnung20.csv
+2020,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NB,18,facharztbezeichnung20.csv
+2020,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NB,6,facharztbezeichnung20.csv
+2020,Radiologie,Radiologie,NB,19,facharztbezeichnung20.csv
+2020,SP Neuroradiologie,SP Neuroradiologie,NB,7,facharztbezeichnung20.csv
+2020,Rechtsmedizin,Rechtsmedizin,NB,0,facharztbezeichnung20.csv
+2020,Strahlentherapie,Strahlentherapie,NB,4,facharztbezeichnung20.csv
+2020,Transfusionsmedizin,Transfusionsmedizin,NB,1,facharztbezeichnung20.csv
+2020,Urologie,Urologie,NB,16,facharztbezeichnung20.csv
+2020,Allgemeinmedizin,Allgemeinmedizin,SB,70,facharztbezeichnung20.csv
+2020,Anästhesiologie,Anästhesiologie,SB,40,facharztbezeichnung20.csv
+2020,Arbeitsmedizin,Arbeitsmedizin,SB,7,facharztbezeichnung20.csv
+2020,Augenheilkunde,Augenheilkunde,SB,11,facharztbezeichnung20.csv
+2020,Allgemeinchirurgie,Allgemeinchirurgie,SB,6,facharztbezeichnung20.csv
+2020,Gefäßchirurgie,Gefäßchirurgie,SB,2,facharztbezeichnung20.csv
+2020,Herzchirurgie,Herzchirurgie,SB,2,facharztbezeichnung20.csv
+2020,Kinderchirurgie,Kinderchirurgie,SB,1,facharztbezeichnung20.csv
+2020,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SB,34,facharztbezeichnung20.csv
+2020,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SB,0,facharztbezeichnung20.csv
+2020,Thoraxchirurgie,Thoraxchirurgie,SB,2,facharztbezeichnung20.csv
+2020,Visceralchirurgie,Viszeralchirurgie,SB,0,facharztbezeichnung20.csv
+2020,Viszeralchirurgie,Viszeralchirurgie,SB,14,facharztbezeichnung20.csv
+2020,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SB,14,facharztbezeichnung20.csv
+2020,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SB,2,facharztbezeichnung20.csv
+2020,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SB,1,facharztbezeichnung20.csv
+2020,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SB,3,facharztbezeichnung20.csv
+2020,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SB,8,facharztbezeichnung20.csv
+2020,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SB,0,facharztbezeichnung20.csv
+2020,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SB,10,facharztbezeichnung20.csv
+2020,Humangenetik,Humangenetik,SB,0,facharztbezeichnung20.csv
+2020,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,SB,0,facharztbezeichnung20.csv
+2020,Innere Medizin,Innere Medizin,SB,63,facharztbezeichnung20.csv
+2020,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SB,2,facharztbezeichnung20.csv
+2020,Innere Medizin u. SP Endokrinologie u. Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,SB,0,facharztbezeichnung20.csv
+2020,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SB,1,facharztbezeichnung20.csv
+2020,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SB,4,facharztbezeichnung20.csv
+2020,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SB,8,facharztbezeichnung20.csv
+2020,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SB,14,facharztbezeichnung20.csv
+2020,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SB,2,facharztbezeichnung20.csv
+2020,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SB,4,facharztbezeichnung20.csv
+2020,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SB,1,facharztbezeichnung20.csv
+2020,Innere Medizin und SP Angiologie,Innere Medizin und SP Angiologie,SB,0,facharztbezeichnung20.csv
+2020,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,SB,0,facharztbezeichnung20.csv
+2020,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SB,28,facharztbezeichnung20.csv
+2020,SP Kinderkardiologie,SP Kinderkardiologie,SB,2,facharztbezeichnung20.csv
+2020,SP Neonatologie,SP Neonatologie,SB,3,facharztbezeichnung20.csv
+2020,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SB,0,facharztbezeichnung20.csv
+2020,SP Neuropädiatrie,SP Neuropädiatrie,SB,6,facharztbezeichnung20.csv
+2020,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SB,1,facharztbezeichnung20.csv
+2020,Laboratoriumsmedizin,Laboratoriumsmedizin,SB,2,facharztbezeichnung20.csv
+2020,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SB,1,facharztbezeichnung20.csv
+2020,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SB,2,facharztbezeichnung20.csv
+2020,Neurochirurgie,Neurochirurgie,SB,4,facharztbezeichnung20.csv
+2020,Neurologie,Neurologie,SB,14,facharztbezeichnung20.csv
+2020,Nuklearmedizin,Nuklearmedizin,SB,1,facharztbezeichnung20.csv
+2020,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SB,1,facharztbezeichnung20.csv
+2020,Neuropathologie,Neuropathologie,SB,1,facharztbezeichnung20.csv
+2020,Pathologie,Pathologie,SB,3,facharztbezeichnung20.csv
+2020,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SB,0,facharztbezeichnung20.csv
+2020,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SB,23,facharztbezeichnung20.csv
+2020,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SB,3,facharztbezeichnung20.csv
+2020,Radiologie,Radiologie,SB,17,facharztbezeichnung20.csv
+2020,SP Neuroradiologie,SP Neuroradiologie,SB,2,facharztbezeichnung20.csv
+2020,Rechtsmedizin,Rechtsmedizin,SB,0,facharztbezeichnung20.csv
+2020,Strahlentherapie,Strahlentherapie,SB,0,facharztbezeichnung20.csv
+2020,Transfusionsmedizin,Transfusionsmedizin,SB,0,facharztbezeichnung20.csv
+2020,Urologie,Urologie,SB,6,facharztbezeichnung20.csv
+2020,Allgemeinmedizin,Allgemeinmedizin,SW,47,facharztbezeichnung20.csv
+2020,Anästhesiologie,Anästhesiologie,SW,34,facharztbezeichnung20.csv
+2020,Arbeitsmedizin,Arbeitsmedizin,SW,3,facharztbezeichnung20.csv
+2020,Augenheilkunde,Augenheilkunde,SW,13,facharztbezeichnung20.csv
+2020,Allgemeinchirurgie,Allgemeinchirurgie,SW,5,facharztbezeichnung20.csv
+2020,Gefäßchirurgie,Gefäßchirurgie,SW,4,facharztbezeichnung20.csv
+2020,Herzchirurgie,Herzchirurgie,SW,1,facharztbezeichnung20.csv
+2020,Kinderchirurgie,Kinderchirurgie,SW,0,facharztbezeichnung20.csv
+2020,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SW,28,facharztbezeichnung20.csv
+2020,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SW,2,facharztbezeichnung20.csv
+2020,Thoraxchirurgie,Thoraxchirurgie,SW,2,facharztbezeichnung20.csv
+2020,Visceralchirurgie,Viszeralchirurgie,SW,1,facharztbezeichnung20.csv
+2020,Viszeralchirurgie,Viszeralchirurgie,SW,10,facharztbezeichnung20.csv
+2020,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SW,15,facharztbezeichnung20.csv
+2020,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SW,0,facharztbezeichnung20.csv
+2020,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SW,6,facharztbezeichnung20.csv
+2020,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SW,0,facharztbezeichnung20.csv
+2020,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SW,6,facharztbezeichnung20.csv
+2020,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SW,1,facharztbezeichnung20.csv
+2020,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SW,8,facharztbezeichnung20.csv
+2020,Humangenetik,Humangenetik,SW,3,facharztbezeichnung20.csv
+2020,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,SW,0,facharztbezeichnung20.csv
+2020,Innere Medizin,Innere Medizin,SW,28,facharztbezeichnung20.csv
+2020,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SW,2,facharztbezeichnung20.csv
+2020,Innere Medizin u. SP Endokrinologie u. Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,SW,0,facharztbezeichnung20.csv
+2020,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SW,2,facharztbezeichnung20.csv
+2020,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SW,6,facharztbezeichnung20.csv
+2020,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SW,6,facharztbezeichnung20.csv
+2020,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SW,12,facharztbezeichnung20.csv
+2020,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SW,2,facharztbezeichnung20.csv
+2020,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SW,1,facharztbezeichnung20.csv
+2020,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SW,2,facharztbezeichnung20.csv
+2020,Innere Medizin und SP Angiologie,Innere Medizin und SP Angiologie,SW,1,facharztbezeichnung20.csv
+2020,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,SW,1,facharztbezeichnung20.csv
+2020,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SW,24,facharztbezeichnung20.csv
+2020,SP Kinderkardiologie,SP Kinderkardiologie,SW,2,facharztbezeichnung20.csv
+2020,SP Neonatologie,SP Neonatologie,SW,5,facharztbezeichnung20.csv
+2020,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SW,1,facharztbezeichnung20.csv
+2020,SP Neuropädiatrie,SP Neuropädiatrie,SW,1,facharztbezeichnung20.csv
+2020,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SW,4,facharztbezeichnung20.csv
+2020,Laboratoriumsmedizin,Laboratoriumsmedizin,SW,1,facharztbezeichnung20.csv
+2020,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SW,2,facharztbezeichnung20.csv
+2020,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SW,2,facharztbezeichnung20.csv
+2020,Neurochirurgie,Neurochirurgie,SW,8,facharztbezeichnung20.csv
+2020,Neurologie,Neurologie,SW,27,facharztbezeichnung20.csv
+2020,Nuklearmedizin,Nuklearmedizin,SW,2,facharztbezeichnung20.csv
+2020,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SW,1,facharztbezeichnung20.csv
+2020,Neuropathologie,Neuropathologie,SW,0,facharztbezeichnung20.csv
+2020,Pathologie,Pathologie,SW,2,facharztbezeichnung20.csv
+2020,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SW,4,facharztbezeichnung20.csv
+2020,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SW,11,facharztbezeichnung20.csv
+2020,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SW,8,facharztbezeichnung20.csv
+2020,Radiologie,Radiologie,SW,17,facharztbezeichnung20.csv
+2020,SP Neuroradiologie,SP Neuroradiologie,SW,1,facharztbezeichnung20.csv
+2020,Rechtsmedizin,Rechtsmedizin,SW,1,facharztbezeichnung20.csv
+2020,Strahlentherapie,Strahlentherapie,SW,2,facharztbezeichnung20.csv
+2020,Transfusionsmedizin,Transfusionsmedizin,SW,1,facharztbezeichnung20.csv
+2020,Urologie,Urologie,SW,4,facharztbezeichnung20.csv
+2021,Allgemeinmedizin,Allgemeinmedizin,NW,74,facharztbezeichnung21.csv
+2021,Anästhesiologie,Anästhesiologie,NW,51,facharztbezeichnung21.csv
+2021,Anatomie,Anatomie,NW,0,facharztbezeichnung21.csv
+2021,Arbeitsmedizin,Arbeitsmedizin,NW,19,facharztbezeichnung21.csv
+2021,Augenheilkunde,Augenheilkunde,NW,14,facharztbezeichnung21.csv
+2021,Allgemeinchirurgie,Allgemeinchirurgie,NW,8,facharztbezeichnung21.csv
+2021,Gefäßchirurgie,Gefäßchirurgie,NW,7,facharztbezeichnung21.csv
+2021,Herzchirurgie,Herzchirurgie,NW,2,facharztbezeichnung21.csv
+2021,Kinderchirurgie,Kinderchirurgie,NW,1,facharztbezeichnung21.csv
+2021,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NW,42,facharztbezeichnung21.csv
+2021,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NW,8,facharztbezeichnung21.csv
+2021,Thoraxchirurgie,Thoraxchirurgie,NW,2,facharztbezeichnung21.csv
+2021,Viszeralchirurgie,Viszeralchirurgie,NW,22,facharztbezeichnung21.csv
+2021,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NW,31,facharztbezeichnung21.csv
+2021,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NW,3,facharztbezeichnung21.csv
+2021,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NW,3,facharztbezeichnung21.csv
+2021,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NW,1,facharztbezeichnung21.csv
+2021,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NW,5,facharztbezeichnung21.csv
+2021,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NW,0,facharztbezeichnung21.csv
+2021,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NW,8,facharztbezeichnung21.csv
+2021,Humangenetik,Humangenetik,NW,2,facharztbezeichnung21.csv
+2021,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,NW,0,facharztbezeichnung21.csv
+2021,Innere Medizin,Innere Medizin,NW,85,facharztbezeichnung21.csv
+2021,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NW,1,facharztbezeichnung21.csv
+2021,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NW,0,facharztbezeichnung21.csv
+2021,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NW,5,facharztbezeichnung21.csv
+2021,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NW,1,facharztbezeichnung21.csv
+2021,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NW,24,facharztbezeichnung21.csv
+2021,Innere Medizin und SP Kardiologie,Innere Medizin und SP Kardiologie,NW,0,facharztbezeichnung21.csv
+2021,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NW,6,facharztbezeichnung21.csv
+2021,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NW,5,facharztbezeichnung21.csv
+2021,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NW,0,facharztbezeichnung21.csv
+2021,SP Gastroenterologie,SP Gastroenterologie,NW,0,facharztbezeichnung21.csv
+2021,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,NW,0,facharztbezeichnung21.csv
+2021,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NW,26,facharztbezeichnung21.csv
+2021,SP Kinderkardiologie,SP Kinderkardiologie,NW,0,facharztbezeichnung21.csv
+2021,SP Neonatologie,SP Neonatologie,NW,7,facharztbezeichnung21.csv
+2021,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NW,1,facharztbezeichnung21.csv
+2021,SP Neuropädiatrie,SP Neuropädiatrie,NW,0,facharztbezeichnung21.csv
+2021,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,NW,0,facharztbezeichnung21.csv
+2021,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NW,4,facharztbezeichnung21.csv
+2021,Laboratoriumsmedizin,Laboratoriumsmedizin,NW,1,facharztbezeichnung21.csv
+2021,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NW,0,facharztbezeichnung21.csv
+2021,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NW,3,facharztbezeichnung21.csv
+2021,Neurochirurgie,Neurochirurgie,NW,5,facharztbezeichnung21.csv
+2021,Neurologie,Neurologie,NW,26,facharztbezeichnung21.csv
+2021,Nuklearmedizin,Nuklearmedizin,NW,3,facharztbezeichnung21.csv
+2021,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NW,3,facharztbezeichnung21.csv
+2021,Neuropathologie,Neuropathologie,NW,0,facharztbezeichnung21.csv
+2021,Pathologie,Pathologie,NW,2,facharztbezeichnung21.csv
+2021,Pharmakologie und Toxikologie,Pharmakologie und Toxikologie,NW,0,facharztbezeichnung21.csv
+2021,Klinische Pharmakologie,Klinische Pharmakologie,NW,0,facharztbezeichnung21.csv
+2021,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NW,0,facharztbezeichnung21.csv
+2021,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NW,27,facharztbezeichnung21.csv
+2021,SP Forensische Psychiatrie,SP Forensische Psychiatrie,NW,1,facharztbezeichnung21.csv
+2021,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NW,9,facharztbezeichnung21.csv
+2021,Radiologie,Radiologie,NW,26,facharztbezeichnung21.csv
+2021,SP Kinderradiologie,SP Kinderradiologie,NW,3,facharztbezeichnung21.csv
+2021,SP Neuroradiologie,SP Neuroradiologie,NW,3,facharztbezeichnung21.csv
+2021,Rechtsmedizin,Rechtsmedizin,NW,0,facharztbezeichnung21.csv
+2021,Strahlentherapie,Strahlentherapie,NW,2,facharztbezeichnung21.csv
+2021,Transfusionsmedizin,Transfusionsmedizin,NW,0,facharztbezeichnung21.csv
+2021,Urologie,Urologie,NW,9,facharztbezeichnung21.csv
+2021,Allgemeinmedizin,Allgemeinmedizin,NB,51,facharztbezeichnung21.csv
+2021,Anästhesiologie,Anästhesiologie,NB,49,facharztbezeichnung21.csv
+2021,Anatomie,Anatomie,NB,0,facharztbezeichnung21.csv
+2021,Arbeitsmedizin,Arbeitsmedizin,NB,6,facharztbezeichnung21.csv
+2021,Augenheilkunde,Augenheilkunde,NB,10,facharztbezeichnung21.csv
+2021,Allgemeinchirurgie,Allgemeinchirurgie,NB,9,facharztbezeichnung21.csv
+2021,Gefäßchirurgie,Gefäßchirurgie,NB,2,facharztbezeichnung21.csv
+2021,Herzchirurgie,Herzchirurgie,NB,1,facharztbezeichnung21.csv
+2021,Kinderchirurgie,Kinderchirurgie,NB,2,facharztbezeichnung21.csv
+2021,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NB,21,facharztbezeichnung21.csv
+2021,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NB,0,facharztbezeichnung21.csv
+2021,Thoraxchirurgie,Thoraxchirurgie,NB,1,facharztbezeichnung21.csv
+2021,Viszeralchirurgie,Viszeralchirurgie,NB,16,facharztbezeichnung21.csv
+2021,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NB,22,facharztbezeichnung21.csv
+2021,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NB,2,facharztbezeichnung21.csv
+2021,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NB,1,facharztbezeichnung21.csv
+2021,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NB,2,facharztbezeichnung21.csv
+2021,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NB,9,facharztbezeichnung21.csv
+2021,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NB,0,facharztbezeichnung21.csv
+2021,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NB,7,facharztbezeichnung21.csv
+2021,Humangenetik,Humangenetik,NB,0,facharztbezeichnung21.csv
+2021,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,NB,0,facharztbezeichnung21.csv
+2021,Innere Medizin,Innere Medizin,NB,63,facharztbezeichnung21.csv
+2021,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NB,5,facharztbezeichnung21.csv
+2021,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NB,0,facharztbezeichnung21.csv
+2021,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NB,6,facharztbezeichnung21.csv
+2021,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NB,11,facharztbezeichnung21.csv
+2021,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NB,42,facharztbezeichnung21.csv
+2021,Innere Medizin und SP Kardiologie,Innere Medizin und SP Kardiologie,NB,0,facharztbezeichnung21.csv
+2021,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NB,5,facharztbezeichnung21.csv
+2021,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NB,10,facharztbezeichnung21.csv
+2021,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NB,1,facharztbezeichnung21.csv
+2021,SP Gastroenterologie,SP Gastroenterologie,NB,0,facharztbezeichnung21.csv
+2021,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,NB,1,facharztbezeichnung21.csv
+2021,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NB,23,facharztbezeichnung21.csv
+2021,SP Kinderkardiologie,SP Kinderkardiologie,NB,3,facharztbezeichnung21.csv
+2021,SP Neonatologie,SP Neonatologie,NB,3,facharztbezeichnung21.csv
+2021,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NB,1,facharztbezeichnung21.csv
+2021,SP Neuropädiatrie,SP Neuropädiatrie,NB,2,facharztbezeichnung21.csv
+2021,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,NB,1,facharztbezeichnung21.csv
+2021,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NB,2,facharztbezeichnung21.csv
+2021,Laboratoriumsmedizin,Laboratoriumsmedizin,NB,3,facharztbezeichnung21.csv
+2021,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NB,1,facharztbezeichnung21.csv
+2021,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NB,1,facharztbezeichnung21.csv
+2021,Neurochirurgie,Neurochirurgie,NB,5,facharztbezeichnung21.csv
+2021,Neurologie,Neurologie,NB,18,facharztbezeichnung21.csv
+2021,Nuklearmedizin,Nuklearmedizin,NB,4,facharztbezeichnung21.csv
+2021,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NB,3,facharztbezeichnung21.csv
+2021,Neuropathologie,Neuropathologie,NB,1,facharztbezeichnung21.csv
+2021,Pathologie,Pathologie,NB,4,facharztbezeichnung21.csv
+2021,Pharmakologie und Toxikologie,Pharmakologie und Toxikologie,NB,0,facharztbezeichnung21.csv
+2021,Klinische Pharmakologie,Klinische Pharmakologie,NB,0,facharztbezeichnung21.csv
+2021,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NB,3,facharztbezeichnung21.csv
+2021,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NB,18,facharztbezeichnung21.csv
+2021,SP Forensische Psychiatrie,SP Forensische Psychiatrie,NB,0,facharztbezeichnung21.csv
+2021,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NB,8,facharztbezeichnung21.csv
+2021,Radiologie,Radiologie,NB,28,facharztbezeichnung21.csv
+2021,SP Kinderradiologie,SP Kinderradiologie,NB,0,facharztbezeichnung21.csv
+2021,SP Neuroradiologie,SP Neuroradiologie,NB,2,facharztbezeichnung21.csv
+2021,Rechtsmedizin,Rechtsmedizin,NB,2,facharztbezeichnung21.csv
+2021,Strahlentherapie,Strahlentherapie,NB,7,facharztbezeichnung21.csv
+2021,Transfusionsmedizin,Transfusionsmedizin,NB,1,facharztbezeichnung21.csv
+2021,Urologie,Urologie,NB,8,facharztbezeichnung21.csv
+2021,Allgemeinmedizin,Allgemeinmedizin,SB,48,facharztbezeichnung21.csv
+2021,Anästhesiologie,Anästhesiologie,SB,27,facharztbezeichnung21.csv
+2021,Anatomie,Anatomie,SB,0,facharztbezeichnung21.csv
+2021,Arbeitsmedizin,Arbeitsmedizin,SB,3,facharztbezeichnung21.csv
+2021,Augenheilkunde,Augenheilkunde,SB,10,facharztbezeichnung21.csv
+2021,Allgemeinchirurgie,Allgemeinchirurgie,SB,3,facharztbezeichnung21.csv
+2021,Gefäßchirurgie,Gefäßchirurgie,SB,5,facharztbezeichnung21.csv
+2021,Herzchirurgie,Herzchirurgie,SB,7,facharztbezeichnung21.csv
+2021,Kinderchirurgie,Kinderchirurgie,SB,1,facharztbezeichnung21.csv
+2021,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SB,26,facharztbezeichnung21.csv
+2021,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SB,4,facharztbezeichnung21.csv
+2021,Thoraxchirurgie,Thoraxchirurgie,SB,0,facharztbezeichnung21.csv
+2021,Viszeralchirurgie,Viszeralchirurgie,SB,13,facharztbezeichnung21.csv
+2021,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SB,28,facharztbezeichnung21.csv
+2021,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SB,1,facharztbezeichnung21.csv
+2021,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SB,3,facharztbezeichnung21.csv
+2021,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SB,1,facharztbezeichnung21.csv
+2021,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SB,6,facharztbezeichnung21.csv
+2021,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SB,1,facharztbezeichnung21.csv
+2021,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SB,7,facharztbezeichnung21.csv
+2021,Humangenetik,Humangenetik,SB,1,facharztbezeichnung21.csv
+2021,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,SB,1,facharztbezeichnung21.csv
+2021,Innere Medizin,Innere Medizin,SB,72,facharztbezeichnung21.csv
+2021,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SB,0,facharztbezeichnung21.csv
+2021,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SB,1,facharztbezeichnung21.csv
+2021,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SB,3,facharztbezeichnung21.csv
+2021,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SB,11,facharztbezeichnung21.csv
+2021,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SB,18,facharztbezeichnung21.csv
+2021,Innere Medizin und SP Kardiologie,Innere Medizin und SP Kardiologie,SB,1,facharztbezeichnung21.csv
+2021,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SB,5,facharztbezeichnung21.csv
+2021,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SB,4,facharztbezeichnung21.csv
+2021,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SB,2,facharztbezeichnung21.csv
+2021,SP Gastroenterologie,SP Gastroenterologie,SB,1,facharztbezeichnung21.csv
+2021,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,SB,0,facharztbezeichnung21.csv
+2021,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SB,27,facharztbezeichnung21.csv
+2021,SP Kinderkardiologie,SP Kinderkardiologie,SB,0,facharztbezeichnung21.csv
+2021,SP Neonatologie,SP Neonatologie,SB,2,facharztbezeichnung21.csv
+2021,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SB,3,facharztbezeichnung21.csv
+2021,SP Neuropädiatrie,SP Neuropädiatrie,SB,5,facharztbezeichnung21.csv
+2021,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,SB,1,facharztbezeichnung21.csv
+2021,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SB,6,facharztbezeichnung21.csv
+2021,Laboratoriumsmedizin,Laboratoriumsmedizin,SB,0,facharztbezeichnung21.csv
+2021,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SB,0,facharztbezeichnung21.csv
+2021,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SB,1,facharztbezeichnung21.csv
+2021,Neurochirurgie,Neurochirurgie,SB,9,facharztbezeichnung21.csv
+2021,Neurologie,Neurologie,SB,16,facharztbezeichnung21.csv
+2021,Nuklearmedizin,Nuklearmedizin,SB,1,facharztbezeichnung21.csv
+2021,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SB,1,facharztbezeichnung21.csv
+2021,Neuropathologie,Neuropathologie,SB,0,facharztbezeichnung21.csv
+2021,Pathologie,Pathologie,SB,3,facharztbezeichnung21.csv
+2021,Pharmakologie und Toxikologie,Pharmakologie und Toxikologie,SB,1,facharztbezeichnung21.csv
+2021,Klinische Pharmakologie,Klinische Pharmakologie,SB,0,facharztbezeichnung21.csv
+2021,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SB,2,facharztbezeichnung21.csv
+2021,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SB,23,facharztbezeichnung21.csv
+2021,SP Forensische Psychiatrie,SP Forensische Psychiatrie,SB,0,facharztbezeichnung21.csv
+2021,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SB,4,facharztbezeichnung21.csv
+2021,Radiologie,Radiologie,SB,15,facharztbezeichnung21.csv
+2021,SP Kinderradiologie,SP Kinderradiologie,SB,1,facharztbezeichnung21.csv
+2021,SP Neuroradiologie,SP Neuroradiologie,SB,4,facharztbezeichnung21.csv
+2021,Rechtsmedizin,Rechtsmedizin,SB,0,facharztbezeichnung21.csv
+2021,Strahlentherapie,Strahlentherapie,SB,2,facharztbezeichnung21.csv
+2021,Transfusionsmedizin,Transfusionsmedizin,SB,0,facharztbezeichnung21.csv
+2021,Urologie,Urologie,SB,5,facharztbezeichnung21.csv
+2021,Allgemeinmedizin,Allgemeinmedizin,SW,56,facharztbezeichnung21.csv
+2021,Anästhesiologie,Anästhesiologie,SW,42,facharztbezeichnung21.csv
+2021,Anatomie,Anatomie,SW,1,facharztbezeichnung21.csv
+2021,Arbeitsmedizin,Arbeitsmedizin,SW,3,facharztbezeichnung21.csv
+2021,Augenheilkunde,Augenheilkunde,SW,11,facharztbezeichnung21.csv
+2021,Allgemeinchirurgie,Allgemeinchirurgie,SW,11,facharztbezeichnung21.csv
+2021,Gefäßchirurgie,Gefäßchirurgie,SW,6,facharztbezeichnung21.csv
+2021,Herzchirurgie,Herzchirurgie,SW,1,facharztbezeichnung21.csv
+2021,Kinderchirurgie,Kinderchirurgie,SW,0,facharztbezeichnung21.csv
+2021,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SW,33,facharztbezeichnung21.csv
+2021,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SW,3,facharztbezeichnung21.csv
+2021,Thoraxchirurgie,Thoraxchirurgie,SW,0,facharztbezeichnung21.csv
+2021,Viszeralchirurgie,Viszeralchirurgie,SW,11,facharztbezeichnung21.csv
+2021,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SW,21,facharztbezeichnung21.csv
+2021,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SW,3,facharztbezeichnung21.csv
+2021,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SW,4,facharztbezeichnung21.csv
+2021,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SW,3,facharztbezeichnung21.csv
+2021,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SW,3,facharztbezeichnung21.csv
+2021,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SW,0,facharztbezeichnung21.csv
+2021,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SW,11,facharztbezeichnung21.csv
+2021,Humangenetik,Humangenetik,SW,1,facharztbezeichnung21.csv
+2021,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,SW,1,facharztbezeichnung21.csv
+2021,Innere Medizin,Innere Medizin,SW,38,facharztbezeichnung21.csv
+2021,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SW,0,facharztbezeichnung21.csv
+2021,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SW,1,facharztbezeichnung21.csv
+2021,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SW,3,facharztbezeichnung21.csv
+2021,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SW,6,facharztbezeichnung21.csv
+2021,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SW,8,facharztbezeichnung21.csv
+2021,Innere Medizin und SP Kardiologie,Innere Medizin und SP Kardiologie,SW,2,facharztbezeichnung21.csv
+2021,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SW,0,facharztbezeichnung21.csv
+2021,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SW,1,facharztbezeichnung21.csv
+2021,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SW,3,facharztbezeichnung21.csv
+2021,SP Gastroenterologie,SP Gastroenterologie,SW,0,facharztbezeichnung21.csv
+2021,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,SW,0,facharztbezeichnung21.csv
+2021,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SW,25,facharztbezeichnung21.csv
+2021,SP Kinderkardiologie,SP Kinderkardiologie,SW,1,facharztbezeichnung21.csv
+2021,SP Neonatologie,SP Neonatologie,SW,8,facharztbezeichnung21.csv
+2021,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SW,1,facharztbezeichnung21.csv
+2021,SP Neuropädiatrie,SP Neuropädiatrie,SW,0,facharztbezeichnung21.csv
+2021,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,SW,1,facharztbezeichnung21.csv
+2021,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SW,4,facharztbezeichnung21.csv
+2021,Laboratoriumsmedizin,Laboratoriumsmedizin,SW,2,facharztbezeichnung21.csv
+2021,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SW,0,facharztbezeichnung21.csv
+2021,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SW,1,facharztbezeichnung21.csv
+2021,Neurochirurgie,Neurochirurgie,SW,3,facharztbezeichnung21.csv
+2021,Neurologie,Neurologie,SW,16,facharztbezeichnung21.csv
+2021,Nuklearmedizin,Nuklearmedizin,SW,3,facharztbezeichnung21.csv
+2021,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SW,0,facharztbezeichnung21.csv
+2021,Neuropathologie,Neuropathologie,SW,0,facharztbezeichnung21.csv
+2021,Pathologie,Pathologie,SW,5,facharztbezeichnung21.csv
+2021,Pharmakologie und Toxikologie,Pharmakologie und Toxikologie,SW,0,facharztbezeichnung21.csv
+2021,Klinische Pharmakologie,Klinische Pharmakologie,SW,1,facharztbezeichnung21.csv
+2021,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SW,6,facharztbezeichnung21.csv
+2021,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SW,17,facharztbezeichnung21.csv
+2021,SP Forensische Psychiatrie,SP Forensische Psychiatrie,SW,0,facharztbezeichnung21.csv
+2021,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SW,10,facharztbezeichnung21.csv
+2021,Radiologie,Radiologie,SW,18,facharztbezeichnung21.csv
+2021,SP Kinderradiologie,SP Kinderradiologie,SW,0,facharztbezeichnung21.csv
+2021,SP Neuroradiologie,SP Neuroradiologie,SW,1,facharztbezeichnung21.csv
+2021,Rechtsmedizin,Rechtsmedizin,SW,1,facharztbezeichnung21.csv
+2021,Strahlentherapie,Strahlentherapie,SW,1,facharztbezeichnung21.csv
+2021,Transfusionsmedizin,Transfusionsmedizin,SW,0,facharztbezeichnung21.csv
+2021,Urologie,Urologie,SW,6,facharztbezeichnung21.csv
+2022,Allgemeinmedizin,Allgemeinmedizin,NW,79,facharztbezeichnung22.csv
+2022,Anästhesiologie,Anästhesiologie,NW,46,facharztbezeichnung22.csv
+2022,Arbeitsmedizin,Arbeitsmedizin,NW,19,facharztbezeichnung22.csv
+2022,Augenheilkunde,Augenheilkunde,NW,9,facharztbezeichnung22.csv
+2022,Allgemeinchirurgie,Allgemeinchirurgie,NW,6,facharztbezeichnung22.csv
+2022,Biochemie,Biochemie,NW,0,facharztbezeichnung22.csv
+2022,Gefäßchirurgie,Gefäßchirurgie,NW,10,facharztbezeichnung22.csv
+2022,Herzchirurgie,Herzchirurgie,NW,1,facharztbezeichnung22.csv
+2022,Kinderchirurgie,Kinderchirurgie,NW,2,facharztbezeichnung22.csv
+2022,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,NW,0,facharztbezeichnung22.csv
+2022,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NW,46,facharztbezeichnung22.csv
+2022,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NW,5,facharztbezeichnung22.csv
+2022,Thoraxchirurgie,Thoraxchirurgie,NW,2,facharztbezeichnung22.csv
+2022,Viszeralchirurgie,Viszeralchirurgie,NW,19,facharztbezeichnung22.csv
+2022,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NW,33,facharztbezeichnung22.csv
+2022,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NW,0,facharztbezeichnung22.csv
+2022,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NW,2,facharztbezeichnung22.csv
+2022,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NW,4,facharztbezeichnung22.csv
+2022,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NW,3,facharztbezeichnung22.csv
+2022,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NW,1,facharztbezeichnung22.csv
+2022,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NW,9,facharztbezeichnung22.csv
+2022,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,NW,0,facharztbezeichnung22.csv
+2022,Innere Medizin,Innere Medizin,NW,69,facharztbezeichnung22.csv
+2022,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NW,1,facharztbezeichnung22.csv
+2022,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NW,1,facharztbezeichnung22.csv
+2022,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NW,9,facharztbezeichnung22.csv
+2022,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NW,4,facharztbezeichnung22.csv
+2022,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NW,20,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Kardiologie,Innere Medizin und SP Kardiologie,NW,0,facharztbezeichnung22.csv
+2022,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NW,3,facharztbezeichnung22.csv
+2022,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NW,7,facharztbezeichnung22.csv
+2022,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NW,0,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Endokrinologie u. Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,NW,1,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,NW,0,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Pneumologie,Innere Medizin und SP Pneumologie,NW,0,facharztbezeichnung22.csv
+2022,Internist/Lungen- und Bronchialheilkunde,Internist/Lungen- und Bronchialheilkunde,NW,0,facharztbezeichnung22.csv
+2022,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NW,36,facharztbezeichnung22.csv
+2022,SP Kinderkardiologie,SP Kinderkardiologie,NW,1,facharztbezeichnung22.csv
+2022,SP Neonatologie,SP Neonatologie,NW,3,facharztbezeichnung22.csv
+2022,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NW,1,facharztbezeichnung22.csv
+2022,SP Neuropädiatrie,SP Neuropädiatrie,NW,3,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,NW,0,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,NW,0,facharztbezeichnung22.csv
+2022,SP Nephrologie in der Kinder- und Jugendmedizin,SP Nephrologie in der Kinder- und Jugendmedizin,NW,0,facharztbezeichnung22.csv
+2022,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NW,4,facharztbezeichnung22.csv
+2022,Laboratoriumsmedizin,Laboratoriumsmedizin,NW,3,facharztbezeichnung22.csv
+2022,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NW,0,facharztbezeichnung22.csv
+2022,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NW,1,facharztbezeichnung22.csv
+2022,Neurochirurgie,Neurochirurgie,NW,3,facharztbezeichnung22.csv
+2022,Neurologie,Neurologie,NW,21,facharztbezeichnung22.csv
+2022,Nuklearmedizin,Nuklearmedizin,NW,3,facharztbezeichnung22.csv
+2022,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NW,2,facharztbezeichnung22.csv
+2022,Neuropathologie,Neuropathologie,NW,0,facharztbezeichnung22.csv
+2022,Pathologie,Pathologie,NW,3,facharztbezeichnung22.csv
+2022,Kieferchirurgie,Kieferchirurgie,NW,1,facharztbezeichnung22.csv
+2022,Klinische Pharmakologie,Klinische Pharmakologie,NW,0,facharztbezeichnung22.csv
+2022,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NW,0,facharztbezeichnung22.csv
+2022,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NW,14,facharztbezeichnung22.csv
+2022,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NW,9,facharztbezeichnung22.csv
+2022,Radiologie,Radiologie,NW,18,facharztbezeichnung22.csv
+2022,SP Kinderradiologie,SP Kinderradiologie,NW,1,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugendradiologie,SP Kinder- und Jugendradiologie,NW,0,facharztbezeichnung22.csv
+2022,SP Neuroradiologie,SP Neuroradiologie,NW,0,facharztbezeichnung22.csv
+2022,Rechtsmedizin,Rechtsmedizin,NW,0,facharztbezeichnung22.csv
+2022,Strahlentherapie,Strahlentherapie,NW,4,facharztbezeichnung22.csv
+2022,Transfusionsmedizin,Transfusionsmedizin,NW,0,facharztbezeichnung22.csv
+2022,Urologie,Urologie,NW,10,facharztbezeichnung22.csv
+2022,Allgemeinmedizin,Allgemeinmedizin,NB,62,facharztbezeichnung22.csv
+2022,Anästhesiologie,Anästhesiologie,NB,49,facharztbezeichnung22.csv
+2022,Arbeitsmedizin,Arbeitsmedizin,NB,6,facharztbezeichnung22.csv
+2022,Augenheilkunde,Augenheilkunde,NB,9,facharztbezeichnung22.csv
+2022,Allgemeinchirurgie,Allgemeinchirurgie,NB,11,facharztbezeichnung22.csv
+2022,Biochemie,Biochemie,NB,0,facharztbezeichnung22.csv
+2022,Gefäßchirurgie,Gefäßchirurgie,NB,6,facharztbezeichnung22.csv
+2022,Herzchirurgie,Herzchirurgie,NB,1,facharztbezeichnung22.csv
+2022,Kinderchirurgie,Kinderchirurgie,NB,3,facharztbezeichnung22.csv
+2022,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,NB,1,facharztbezeichnung22.csv
+2022,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NB,34,facharztbezeichnung22.csv
+2022,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NB,0,facharztbezeichnung22.csv
+2022,Thoraxchirurgie,Thoraxchirurgie,NB,0,facharztbezeichnung22.csv
+2022,Viszeralchirurgie,Viszeralchirurgie,NB,15,facharztbezeichnung22.csv
+2022,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NB,25,facharztbezeichnung22.csv
+2022,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NB,1,facharztbezeichnung22.csv
+2022,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NB,2,facharztbezeichnung22.csv
+2022,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NB,2,facharztbezeichnung22.csv
+2022,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NB,10,facharztbezeichnung22.csv
+2022,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NB,0,facharztbezeichnung22.csv
+2022,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NB,18,facharztbezeichnung22.csv
+2022,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,NB,2,facharztbezeichnung22.csv
+2022,Innere Medizin,Innere Medizin,NB,69,facharztbezeichnung22.csv
+2022,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NB,3,facharztbezeichnung22.csv
+2022,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NB,3,facharztbezeichnung22.csv
+2022,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NB,11,facharztbezeichnung22.csv
+2022,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NB,8,facharztbezeichnung22.csv
+2022,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NB,11,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Kardiologie,Innere Medizin und SP Kardiologie,NB,0,facharztbezeichnung22.csv
+2022,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NB,4,facharztbezeichnung22.csv
+2022,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NB,2,facharztbezeichnung22.csv
+2022,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NB,1,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Endokrinologie u. Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,NB,0,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,NB,0,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Pneumologie,Innere Medizin und SP Pneumologie,NB,0,facharztbezeichnung22.csv
+2022,Internist/Lungen- und Bronchialheilkunde,Internist/Lungen- und Bronchialheilkunde,NB,0,facharztbezeichnung22.csv
+2022,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NB,25,facharztbezeichnung22.csv
+2022,SP Kinderkardiologie,SP Kinderkardiologie,NB,0,facharztbezeichnung22.csv
+2022,SP Neonatologie,SP Neonatologie,NB,1,facharztbezeichnung22.csv
+2022,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NB,0,facharztbezeichnung22.csv
+2022,SP Neuropädiatrie,SP Neuropädiatrie,NB,1,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,NB,0,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,NB,0,facharztbezeichnung22.csv
+2022,SP Nephrologie in der Kinder- und Jugendmedizin,SP Nephrologie in der Kinder- und Jugendmedizin,NB,0,facharztbezeichnung22.csv
+2022,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NB,5,facharztbezeichnung22.csv
+2022,Laboratoriumsmedizin,Laboratoriumsmedizin,NB,4,facharztbezeichnung22.csv
+2022,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NB,1,facharztbezeichnung22.csv
+2022,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NB,4,facharztbezeichnung22.csv
+2022,Neurochirurgie,Neurochirurgie,NB,4,facharztbezeichnung22.csv
+2022,Neurologie,Neurologie,NB,20,facharztbezeichnung22.csv
+2022,Nuklearmedizin,Nuklearmedizin,NB,1,facharztbezeichnung22.csv
+2022,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NB,2,facharztbezeichnung22.csv
+2022,Neuropathologie,Neuropathologie,NB,0,facharztbezeichnung22.csv
+2022,Pathologie,Pathologie,NB,4,facharztbezeichnung22.csv
+2022,Kieferchirurgie,Kieferchirurgie,NB,0,facharztbezeichnung22.csv
+2022,Klinische Pharmakologie,Klinische Pharmakologie,NB,0,facharztbezeichnung22.csv
+2022,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NB,0,facharztbezeichnung22.csv
+2022,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NB,18,facharztbezeichnung22.csv
+2022,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NB,10,facharztbezeichnung22.csv
+2022,Radiologie,Radiologie,NB,26,facharztbezeichnung22.csv
+2022,SP Kinderradiologie,SP Kinderradiologie,NB,0,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugendradiologie,SP Kinder- und Jugendradiologie,NB,1,facharztbezeichnung22.csv
+2022,SP Neuroradiologie,SP Neuroradiologie,NB,7,facharztbezeichnung22.csv
+2022,Rechtsmedizin,Rechtsmedizin,NB,1,facharztbezeichnung22.csv
+2022,Strahlentherapie,Strahlentherapie,NB,7,facharztbezeichnung22.csv
+2022,Transfusionsmedizin,Transfusionsmedizin,NB,2,facharztbezeichnung22.csv
+2022,Urologie,Urologie,NB,9,facharztbezeichnung22.csv
+2022,Allgemeinmedizin,Allgemeinmedizin,SB,65,facharztbezeichnung22.csv
+2022,Anästhesiologie,Anästhesiologie,SB,32,facharztbezeichnung22.csv
+2022,Arbeitsmedizin,Arbeitsmedizin,SB,6,facharztbezeichnung22.csv
+2022,Augenheilkunde,Augenheilkunde,SB,10,facharztbezeichnung22.csv
+2022,Allgemeinchirurgie,Allgemeinchirurgie,SB,1,facharztbezeichnung22.csv
+2022,Biochemie,Biochemie,SB,0,facharztbezeichnung22.csv
+2022,Gefäßchirurgie,Gefäßchirurgie,SB,2,facharztbezeichnung22.csv
+2022,Herzchirurgie,Herzchirurgie,SB,0,facharztbezeichnung22.csv
+2022,Kinderchirurgie,Kinderchirurgie,SB,1,facharztbezeichnung22.csv
+2022,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,SB,0,facharztbezeichnung22.csv
+2022,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SB,27,facharztbezeichnung22.csv
+2022,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SB,2,facharztbezeichnung22.csv
+2022,Thoraxchirurgie,Thoraxchirurgie,SB,3,facharztbezeichnung22.csv
+2022,Viszeralchirurgie,Viszeralchirurgie,SB,6,facharztbezeichnung22.csv
+2022,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SB,22,facharztbezeichnung22.csv
+2022,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SB,0,facharztbezeichnung22.csv
+2022,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SB,1,facharztbezeichnung22.csv
+2022,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SB,2,facharztbezeichnung22.csv
+2022,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SB,4,facharztbezeichnung22.csv
+2022,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SB,0,facharztbezeichnung22.csv
+2022,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SB,5,facharztbezeichnung22.csv
+2022,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,SB,1,facharztbezeichnung22.csv
+2022,Innere Medizin,Innere Medizin,SB,73,facharztbezeichnung22.csv
+2022,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SB,0,facharztbezeichnung22.csv
+2022,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SB,0,facharztbezeichnung22.csv
+2022,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SB,6,facharztbezeichnung22.csv
+2022,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SB,4,facharztbezeichnung22.csv
+2022,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SB,17,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Kardiologie,Innere Medizin und SP Kardiologie,SB,0,facharztbezeichnung22.csv
+2022,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SB,3,facharztbezeichnung22.csv
+2022,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SB,1,facharztbezeichnung22.csv
+2022,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SB,2,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Endokrinologie u. Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,SB,0,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,SB,0,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Pneumologie,Innere Medizin und SP Pneumologie,SB,1,facharztbezeichnung22.csv
+2022,Internist/Lungen- und Bronchialheilkunde,Internist/Lungen- und Bronchialheilkunde,SB,0,facharztbezeichnung22.csv
+2022,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SB,26,facharztbezeichnung22.csv
+2022,SP Kinderkardiologie,SP Kinderkardiologie,SB,2,facharztbezeichnung22.csv
+2022,SP Neonatologie,SP Neonatologie,SB,3,facharztbezeichnung22.csv
+2022,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SB,0,facharztbezeichnung22.csv
+2022,SP Neuropädiatrie,SP Neuropädiatrie,SB,2,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,SB,1,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,SB,0,facharztbezeichnung22.csv
+2022,SP Nephrologie in der Kinder- und Jugendmedizin,SP Nephrologie in der Kinder- und Jugendmedizin,SB,0,facharztbezeichnung22.csv
+2022,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SB,13,facharztbezeichnung22.csv
+2022,Laboratoriumsmedizin,Laboratoriumsmedizin,SB,1,facharztbezeichnung22.csv
+2022,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SB,1,facharztbezeichnung22.csv
+2022,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SB,3,facharztbezeichnung22.csv
+2022,Neurochirurgie,Neurochirurgie,SB,3,facharztbezeichnung22.csv
+2022,Neurologie,Neurologie,SB,17,facharztbezeichnung22.csv
+2022,Nuklearmedizin,Nuklearmedizin,SB,3,facharztbezeichnung22.csv
+2022,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SB,2,facharztbezeichnung22.csv
+2022,Neuropathologie,Neuropathologie,SB,1,facharztbezeichnung22.csv
+2022,Pathologie,Pathologie,SB,3,facharztbezeichnung22.csv
+2022,Kieferchirurgie,Kieferchirurgie,SB,0,facharztbezeichnung22.csv
+2022,Klinische Pharmakologie,Klinische Pharmakologie,SB,0,facharztbezeichnung22.csv
+2022,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SB,4,facharztbezeichnung22.csv
+2022,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SB,35,facharztbezeichnung22.csv
+2022,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SB,12,facharztbezeichnung22.csv
+2022,Radiologie,Radiologie,SB,11,facharztbezeichnung22.csv
+2022,SP Kinderradiologie,SP Kinderradiologie,SB,0,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugendradiologie,SP Kinder- und Jugendradiologie,SB,1,facharztbezeichnung22.csv
+2022,SP Neuroradiologie,SP Neuroradiologie,SB,4,facharztbezeichnung22.csv
+2022,Rechtsmedizin,Rechtsmedizin,SB,0,facharztbezeichnung22.csv
+2022,Strahlentherapie,Strahlentherapie,SB,5,facharztbezeichnung22.csv
+2022,Transfusionsmedizin,Transfusionsmedizin,SB,1,facharztbezeichnung22.csv
+2022,Urologie,Urologie,SB,10,facharztbezeichnung22.csv
+2022,Allgemeinmedizin,Allgemeinmedizin,SW,44,facharztbezeichnung22.csv
+2022,Anästhesiologie,Anästhesiologie,SW,37,facharztbezeichnung22.csv
+2022,Arbeitsmedizin,Arbeitsmedizin,SW,2,facharztbezeichnung22.csv
+2022,Augenheilkunde,Augenheilkunde,SW,14,facharztbezeichnung22.csv
+2022,Allgemeinchirurgie,Allgemeinchirurgie,SW,3,facharztbezeichnung22.csv
+2022,Biochemie,Biochemie,SW,1,facharztbezeichnung22.csv
+2022,Gefäßchirurgie,Gefäßchirurgie,SW,4,facharztbezeichnung22.csv
+2022,Herzchirurgie,Herzchirurgie,SW,4,facharztbezeichnung22.csv
+2022,Kinderchirurgie,Kinderchirurgie,SW,0,facharztbezeichnung22.csv
+2022,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,SW,0,facharztbezeichnung22.csv
+2022,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SW,21,facharztbezeichnung22.csv
+2022,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SW,1,facharztbezeichnung22.csv
+2022,Thoraxchirurgie,Thoraxchirurgie,SW,2,facharztbezeichnung22.csv
+2022,Viszeralchirurgie,Viszeralchirurgie,SW,7,facharztbezeichnung22.csv
+2022,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SW,25,facharztbezeichnung22.csv
+2022,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SW,3,facharztbezeichnung22.csv
+2022,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SW,3,facharztbezeichnung22.csv
+2022,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SW,2,facharztbezeichnung22.csv
+2022,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SW,4,facharztbezeichnung22.csv
+2022,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SW,0,facharztbezeichnung22.csv
+2022,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SW,10,facharztbezeichnung22.csv
+2022,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,SW,0,facharztbezeichnung22.csv
+2022,Innere Medizin,Innere Medizin,SW,24,facharztbezeichnung22.csv
+2022,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SW,0,facharztbezeichnung22.csv
+2022,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SW,2,facharztbezeichnung22.csv
+2022,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SW,8,facharztbezeichnung22.csv
+2022,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SW,7,facharztbezeichnung22.csv
+2022,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SW,11,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Kardiologie,Innere Medizin und SP Kardiologie,SW,0,facharztbezeichnung22.csv
+2022,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SW,4,facharztbezeichnung22.csv
+2022,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SW,7,facharztbezeichnung22.csv
+2022,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SW,1,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Endokrinologie u. Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,SW,0,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Hämatologie u. Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,SW,4,facharztbezeichnung22.csv
+2022,Innere Medizin und SP Pneumologie,Innere Medizin und SP Pneumologie,SW,0,facharztbezeichnung22.csv
+2022,Internist/Lungen- und Bronchialheilkunde,Internist/Lungen- und Bronchialheilkunde,SW,1,facharztbezeichnung22.csv
+2022,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SW,19,facharztbezeichnung22.csv
+2022,SP Kinderkardiologie,SP Kinderkardiologie,SW,0,facharztbezeichnung22.csv
+2022,SP Neonatologie,SP Neonatologie,SW,1,facharztbezeichnung22.csv
+2022,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SW,1,facharztbezeichnung22.csv
+2022,SP Neuropädiatrie,SP Neuropädiatrie,SW,3,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,SW,0,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,SW,1,facharztbezeichnung22.csv
+2022,SP Nephrologie in der Kinder- und Jugendmedizin,SP Nephrologie in der Kinder- und Jugendmedizin,SW,2,facharztbezeichnung22.csv
+2022,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SW,4,facharztbezeichnung22.csv
+2022,Laboratoriumsmedizin,Laboratoriumsmedizin,SW,1,facharztbezeichnung22.csv
+2022,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SW,1,facharztbezeichnung22.csv
+2022,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SW,3,facharztbezeichnung22.csv
+2022,Neurochirurgie,Neurochirurgie,SW,5,facharztbezeichnung22.csv
+2022,Neurologie,Neurologie,SW,15,facharztbezeichnung22.csv
+2022,Nuklearmedizin,Nuklearmedizin,SW,2,facharztbezeichnung22.csv
+2022,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SW,0,facharztbezeichnung22.csv
+2022,Neuropathologie,Neuropathologie,SW,0,facharztbezeichnung22.csv
+2022,Pathologie,Pathologie,SW,2,facharztbezeichnung22.csv
+2022,Kieferchirurgie,Kieferchirurgie,SW,0,facharztbezeichnung22.csv
+2022,Klinische Pharmakologie,Klinische Pharmakologie,SW,1,facharztbezeichnung22.csv
+2022,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SW,2,facharztbezeichnung22.csv
+2022,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SW,11,facharztbezeichnung22.csv
+2022,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SW,4,facharztbezeichnung22.csv
+2022,Radiologie,Radiologie,SW,14,facharztbezeichnung22.csv
+2022,SP Kinderradiologie,SP Kinderradiologie,SW,1,facharztbezeichnung22.csv
+2022,SP Kinder- und Jugendradiologie,SP Kinder- und Jugendradiologie,SW,1,facharztbezeichnung22.csv
+2022,SP Neuroradiologie,SP Neuroradiologie,SW,4,facharztbezeichnung22.csv
+2022,Rechtsmedizin,Rechtsmedizin,SW,0,facharztbezeichnung22.csv
+2022,Strahlentherapie,Strahlentherapie,SW,2,facharztbezeichnung22.csv
+2022,Transfusionsmedizin,Transfusionsmedizin,SW,0,facharztbezeichnung22.csv
+2022,Urologie,Urologie,SW,8,facharztbezeichnung22.csv
+2023,Allgemeinmedizin,Allgemeinmedizin,NW,63,facharztbezeichnung23.csv
+2023,Anästhesiologie,Anästhesiologie,NW,52,facharztbezeichnung23.csv
+2023,Arbeitsmedizin,Arbeitsmedizin,NW,10,facharztbezeichnung23.csv
+2023,Augenheilkunde,Augenheilkunde,NW,10,facharztbezeichnung23.csv
+2023,Allgemeinchirurgie,Allgemeinchirurgie,NW,5,facharztbezeichnung23.csv
+2023,Gefäßchirurgie,Gefäßchirurgie,NW,2,facharztbezeichnung23.csv
+2023,Herzchirurgie,Herzchirurgie,NW,1,facharztbezeichnung23.csv
+2023,Kinderchirurgie,Kinderchirurgie,NW,2,facharztbezeichnung23.csv
+2023,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,NW,1,facharztbezeichnung23.csv
+2023,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NW,30,facharztbezeichnung23.csv
+2023,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NW,6,facharztbezeichnung23.csv
+2023,"Plastische, Rekonstruktive und Ästhetische Chirurgie","Plastische, Rekonstruktive und Ästhetische Chirurgie",NW,0,facharztbezeichnung23.csv
+2023,Thoraxchirurgie,Thoraxchirurgie,NW,3,facharztbezeichnung23.csv
+2023,Viszeralchirurgie,Viszeralchirurgie,NW,19,facharztbezeichnung23.csv
+2023,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NW,31,facharztbezeichnung23.csv
+2023,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NW,1,facharztbezeichnung23.csv
+2023,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NW,3,facharztbezeichnung23.csv
+2023,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NW,2,facharztbezeichnung23.csv
+2023,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NW,5,facharztbezeichnung23.csv
+2023,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NW,8,facharztbezeichnung23.csv
+2023,Humangenetik,Humangenetik,NW,1,facharztbezeichnung23.csv
+2023,Innere Medizin,Innere Medizin,NW,71,facharztbezeichnung23.csv
+2023,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NW,3,facharztbezeichnung23.csv
+2023,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NW,0,facharztbezeichnung23.csv
+2023,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NW,7,facharztbezeichnung23.csv
+2023,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NW,3,facharztbezeichnung23.csv
+2023,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NW,20,facharztbezeichnung23.csv
+2023,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NW,5,facharztbezeichnung23.csv
+2023,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NW,3,facharztbezeichnung23.csv
+2023,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NW,1,facharztbezeichnung23.csv
+2023,Innere Medizin und Infektiologie,Innere Medizin und Infektiologie,NW,3,facharztbezeichnung23.csv
+2023,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NW,33,facharztbezeichnung23.csv
+2023,SP Kinderkardiologie,SP Kinderkardiologie,NW,0,facharztbezeichnung23.csv
+2023,SP Neonatologie,SP Neonatologie,NW,4,facharztbezeichnung23.csv
+2023,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NW,0,facharztbezeichnung23.csv
+2023,SP Neuropädiatrie,SP Neuropädiatrie,NW,4,facharztbezeichnung23.csv
+2023,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,NW,1,facharztbezeichnung23.csv
+2023,SP Nephrologie in der Kinder- und Jugendmedizin,SP Nephrologie in der Kinder- und Jugendmedizin,NW,1,facharztbezeichnung23.csv
+2023,TG Kinderneonatologie,TG Kinderneonatologie,NW,0,facharztbezeichnung23.csv
+2023,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NW,7,facharztbezeichnung23.csv
+2023,Laboratoriumsmedizin,Laboratoriumsmedizin,NW,2,facharztbezeichnung23.csv
+2023,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NW,0,facharztbezeichnung23.csv
+2023,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NW,3,facharztbezeichnung23.csv
+2023,Neurochirurgie,Neurochirurgie,NW,3,facharztbezeichnung23.csv
+2023,Neurologie,Neurologie,NW,22,facharztbezeichnung23.csv
+2023,Nuklearmedizin,Nuklearmedizin,NW,2,facharztbezeichnung23.csv
+2023,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NW,1,facharztbezeichnung23.csv
+2023,Neuropathologie,Neuropathologie,NW,0,facharztbezeichnung23.csv
+2023,Pathologie,Pathologie,NW,1,facharztbezeichnung23.csv
+2023,Klinische Pharmakologie,Klinische Pharmakologie,NW,0,facharztbezeichnung23.csv
+2023,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NW,0,facharztbezeichnung23.csv
+2023,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NW,31,facharztbezeichnung23.csv
+2023,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NW,7,facharztbezeichnung23.csv
+2023,Radiologie,Radiologie,NW,19,facharztbezeichnung23.csv
+2023,SP Kinderradiologie,SP Kinderradiologie,NW,1,facharztbezeichnung23.csv
+2023,SP Neuroradiologie,SP Neuroradiologie,NW,1,facharztbezeichnung23.csv
+2023,Rechtsmedizin,Rechtsmedizin,NW,1,facharztbezeichnung23.csv
+2023,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NW,0,facharztbezeichnung23.csv
+2023,Strahlentherapie,Strahlentherapie,NW,2,facharztbezeichnung23.csv
+2023,Urologie,Urologie,NW,9,facharztbezeichnung23.csv
+2023,Allgemeinmedizin,Allgemeinmedizin,NB,62,facharztbezeichnung23.csv
+2023,Anästhesiologie,Anästhesiologie,NB,49,facharztbezeichnung23.csv
+2023,Arbeitsmedizin,Arbeitsmedizin,NB,9,facharztbezeichnung23.csv
+2023,Augenheilkunde,Augenheilkunde,NB,20,facharztbezeichnung23.csv
+2023,Allgemeinchirurgie,Allgemeinchirurgie,NB,8,facharztbezeichnung23.csv
+2023,Gefäßchirurgie,Gefäßchirurgie,NB,5,facharztbezeichnung23.csv
+2023,Herzchirurgie,Herzchirurgie,NB,3,facharztbezeichnung23.csv
+2023,Kinderchirurgie,Kinderchirurgie,NB,1,facharztbezeichnung23.csv
+2023,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,NB,0,facharztbezeichnung23.csv
+2023,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NB,23,facharztbezeichnung23.csv
+2023,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NB,3,facharztbezeichnung23.csv
+2023,"Plastische, Rekonstruktive und Ästhetische Chirurgie","Plastische, Rekonstruktive und Ästhetische Chirurgie",NB,0,facharztbezeichnung23.csv
+2023,Thoraxchirurgie,Thoraxchirurgie,NB,3,facharztbezeichnung23.csv
+2023,Viszeralchirurgie,Viszeralchirurgie,NB,19,facharztbezeichnung23.csv
+2023,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NB,23,facharztbezeichnung23.csv
+2023,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NB,2,facharztbezeichnung23.csv
+2023,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NB,2,facharztbezeichnung23.csv
+2023,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NB,2,facharztbezeichnung23.csv
+2023,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NB,11,facharztbezeichnung23.csv
+2023,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NB,14,facharztbezeichnung23.csv
+2023,Humangenetik,Humangenetik,NB,1,facharztbezeichnung23.csv
+2023,Innere Medizin,Innere Medizin,NB,50,facharztbezeichnung23.csv
+2023,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NB,3,facharztbezeichnung23.csv
+2023,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NB,2,facharztbezeichnung23.csv
+2023,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NB,9,facharztbezeichnung23.csv
+2023,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NB,11,facharztbezeichnung23.csv
+2023,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NB,18,facharztbezeichnung23.csv
+2023,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NB,2,facharztbezeichnung23.csv
+2023,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NB,6,facharztbezeichnung23.csv
+2023,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NB,3,facharztbezeichnung23.csv
+2023,Innere Medizin und Infektiologie,Innere Medizin und Infektiologie,NB,8,facharztbezeichnung23.csv
+2023,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NB,24,facharztbezeichnung23.csv
+2023,SP Kinderkardiologie,SP Kinderkardiologie,NB,1,facharztbezeichnung23.csv
+2023,SP Neonatologie,SP Neonatologie,NB,3,facharztbezeichnung23.csv
+2023,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NB,1,facharztbezeichnung23.csv
+2023,SP Neuropädiatrie,SP Neuropädiatrie,NB,2,facharztbezeichnung23.csv
+2023,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,NB,2,facharztbezeichnung23.csv
+2023,SP Nephrologie in der Kinder- und Jugendmedizin,SP Nephrologie in der Kinder- und Jugendmedizin,NB,0,facharztbezeichnung23.csv
+2023,TG Kinderneonatologie,TG Kinderneonatologie,NB,0,facharztbezeichnung23.csv
+2023,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NB,5,facharztbezeichnung23.csv
+2023,Laboratoriumsmedizin,Laboratoriumsmedizin,NB,5,facharztbezeichnung23.csv
+2023,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NB,1,facharztbezeichnung23.csv
+2023,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NB,2,facharztbezeichnung23.csv
+2023,Neurochirurgie,Neurochirurgie,NB,5,facharztbezeichnung23.csv
+2023,Neurologie,Neurologie,NB,15,facharztbezeichnung23.csv
+2023,Nuklearmedizin,Nuklearmedizin,NB,2,facharztbezeichnung23.csv
+2023,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NB,2,facharztbezeichnung23.csv
+2023,Neuropathologie,Neuropathologie,NB,2,facharztbezeichnung23.csv
+2023,Pathologie,Pathologie,NB,2,facharztbezeichnung23.csv
+2023,Klinische Pharmakologie,Klinische Pharmakologie,NB,1,facharztbezeichnung23.csv
+2023,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NB,2,facharztbezeichnung23.csv
+2023,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NB,19,facharztbezeichnung23.csv
+2023,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NB,7,facharztbezeichnung23.csv
+2023,Radiologie,Radiologie,NB,29,facharztbezeichnung23.csv
+2023,SP Kinderradiologie,SP Kinderradiologie,NB,0,facharztbezeichnung23.csv
+2023,SP Neuroradiologie,SP Neuroradiologie,NB,1,facharztbezeichnung23.csv
+2023,Rechtsmedizin,Rechtsmedizin,NB,2,facharztbezeichnung23.csv
+2023,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NB,0,facharztbezeichnung23.csv
+2023,Strahlentherapie,Strahlentherapie,NB,6,facharztbezeichnung23.csv
+2023,Urologie,Urologie,NB,16,facharztbezeichnung23.csv
+2023,Allgemeinmedizin,Allgemeinmedizin,SB,72,facharztbezeichnung23.csv
+2023,Anästhesiologie,Anästhesiologie,SB,32,facharztbezeichnung23.csv
+2023,Arbeitsmedizin,Arbeitsmedizin,SB,12,facharztbezeichnung23.csv
+2023,Augenheilkunde,Augenheilkunde,SB,10,facharztbezeichnung23.csv
+2023,Allgemeinchirurgie,Allgemeinchirurgie,SB,10,facharztbezeichnung23.csv
+2023,Gefäßchirurgie,Gefäßchirurgie,SB,7,facharztbezeichnung23.csv
+2023,Herzchirurgie,Herzchirurgie,SB,3,facharztbezeichnung23.csv
+2023,Kinderchirurgie,Kinderchirurgie,SB,0,facharztbezeichnung23.csv
+2023,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,SB,0,facharztbezeichnung23.csv
+2023,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SB,24,facharztbezeichnung23.csv
+2023,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SB,2,facharztbezeichnung23.csv
+2023,"Plastische, Rekonstruktive und Ästhetische Chirurgie","Plastische, Rekonstruktive und Ästhetische Chirurgie",SB,1,facharztbezeichnung23.csv
+2023,Thoraxchirurgie,Thoraxchirurgie,SB,0,facharztbezeichnung23.csv
+2023,Viszeralchirurgie,Viszeralchirurgie,SB,15,facharztbezeichnung23.csv
+2023,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SB,25,facharztbezeichnung23.csv
+2023,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SB,0,facharztbezeichnung23.csv
+2023,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SB,2,facharztbezeichnung23.csv
+2023,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SB,1,facharztbezeichnung23.csv
+2023,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SB,5,facharztbezeichnung23.csv
+2023,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SB,10,facharztbezeichnung23.csv
+2023,Humangenetik,Humangenetik,SB,1,facharztbezeichnung23.csv
+2023,Innere Medizin,Innere Medizin,SB,64,facharztbezeichnung23.csv
+2023,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SB,1,facharztbezeichnung23.csv
+2023,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SB,1,facharztbezeichnung23.csv
+2023,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SB,5,facharztbezeichnung23.csv
+2023,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SB,8,facharztbezeichnung23.csv
+2023,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SB,19,facharztbezeichnung23.csv
+2023,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SB,1,facharztbezeichnung23.csv
+2023,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SB,2,facharztbezeichnung23.csv
+2023,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SB,1,facharztbezeichnung23.csv
+2023,Innere Medizin und Infektiologie,Innere Medizin und Infektiologie,SB,6,facharztbezeichnung23.csv
+2023,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SB,9,facharztbezeichnung23.csv
+2023,SP Kinderkardiologie,SP Kinderkardiologie,SB,0,facharztbezeichnung23.csv
+2023,SP Neonatologie,SP Neonatologie,SB,2,facharztbezeichnung23.csv
+2023,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SB,0,facharztbezeichnung23.csv
+2023,SP Neuropädiatrie,SP Neuropädiatrie,SB,1,facharztbezeichnung23.csv
+2023,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,SB,0,facharztbezeichnung23.csv
+2023,SP Nephrologie in der Kinder- und Jugendmedizin,SP Nephrologie in der Kinder- und Jugendmedizin,SB,0,facharztbezeichnung23.csv
+2023,TG Kinderneonatologie,TG Kinderneonatologie,SB,0,facharztbezeichnung23.csv
+2023,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SB,1,facharztbezeichnung23.csv
+2023,Laboratoriumsmedizin,Laboratoriumsmedizin,SB,3,facharztbezeichnung23.csv
+2023,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SB,2,facharztbezeichnung23.csv
+2023,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SB,0,facharztbezeichnung23.csv
+2023,Neurochirurgie,Neurochirurgie,SB,4,facharztbezeichnung23.csv
+2023,Neurologie,Neurologie,SB,17,facharztbezeichnung23.csv
+2023,Nuklearmedizin,Nuklearmedizin,SB,2,facharztbezeichnung23.csv
+2023,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SB,3,facharztbezeichnung23.csv
+2023,Neuropathologie,Neuropathologie,SB,0,facharztbezeichnung23.csv
+2023,Pathologie,Pathologie,SB,1,facharztbezeichnung23.csv
+2023,Klinische Pharmakologie,Klinische Pharmakologie,SB,0,facharztbezeichnung23.csv
+2023,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SB,3,facharztbezeichnung23.csv
+2023,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SB,28,facharztbezeichnung23.csv
+2023,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SB,10,facharztbezeichnung23.csv
+2023,Radiologie,Radiologie,SB,16,facharztbezeichnung23.csv
+2023,SP Kinderradiologie,SP Kinderradiologie,SB,1,facharztbezeichnung23.csv
+2023,SP Neuroradiologie,SP Neuroradiologie,SB,1,facharztbezeichnung23.csv
+2023,Rechtsmedizin,Rechtsmedizin,SB,0,facharztbezeichnung23.csv
+2023,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SB,0,facharztbezeichnung23.csv
+2023,Strahlentherapie,Strahlentherapie,SB,4,facharztbezeichnung23.csv
+2023,Urologie,Urologie,SB,8,facharztbezeichnung23.csv
+2023,Allgemeinmedizin,Allgemeinmedizin,SW,69,facharztbezeichnung23.csv
+2023,Anästhesiologie,Anästhesiologie,SW,50,facharztbezeichnung23.csv
+2023,Arbeitsmedizin,Arbeitsmedizin,SW,4,facharztbezeichnung23.csv
+2023,Augenheilkunde,Augenheilkunde,SW,7,facharztbezeichnung23.csv
+2023,Allgemeinchirurgie,Allgemeinchirurgie,SW,4,facharztbezeichnung23.csv
+2023,Gefäßchirurgie,Gefäßchirurgie,SW,2,facharztbezeichnung23.csv
+2023,Herzchirurgie,Herzchirurgie,SW,3,facharztbezeichnung23.csv
+2023,Kinderchirurgie,Kinderchirurgie,SW,0,facharztbezeichnung23.csv
+2023,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,SW,0,facharztbezeichnung23.csv
+2023,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SW,24,facharztbezeichnung23.csv
+2023,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SW,2,facharztbezeichnung23.csv
+2023,"Plastische, Rekonstruktive und Ästhetische Chirurgie","Plastische, Rekonstruktive und Ästhetische Chirurgie",SW,2,facharztbezeichnung23.csv
+2023,Thoraxchirurgie,Thoraxchirurgie,SW,0,facharztbezeichnung23.csv
+2023,Viszeralchirurgie,Viszeralchirurgie,SW,9,facharztbezeichnung23.csv
+2023,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SW,22,facharztbezeichnung23.csv
+2023,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SW,3,facharztbezeichnung23.csv
+2023,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SW,1,facharztbezeichnung23.csv
+2023,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SW,2,facharztbezeichnung23.csv
+2023,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SW,10,facharztbezeichnung23.csv
+2023,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SW,7,facharztbezeichnung23.csv
+2023,Humangenetik,Humangenetik,SW,1,facharztbezeichnung23.csv
+2023,Innere Medizin,Innere Medizin,SW,41,facharztbezeichnung23.csv
+2023,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SW,1,facharztbezeichnung23.csv
+2023,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SW,2,facharztbezeichnung23.csv
+2023,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SW,9,facharztbezeichnung23.csv
+2023,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SW,2,facharztbezeichnung23.csv
+2023,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SW,9,facharztbezeichnung23.csv
+2023,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SW,2,facharztbezeichnung23.csv
+2023,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SW,3,facharztbezeichnung23.csv
+2023,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SW,1,facharztbezeichnung23.csv
+2023,Innere Medizin und Infektiologie,Innere Medizin und Infektiologie,SW,4,facharztbezeichnung23.csv
+2023,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SW,25,facharztbezeichnung23.csv
+2023,SP Kinderkardiologie,SP Kinderkardiologie,SW,3,facharztbezeichnung23.csv
+2023,SP Neonatologie,SP Neonatologie,SW,2,facharztbezeichnung23.csv
+2023,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SW,2,facharztbezeichnung23.csv
+2023,SP Neuropädiatrie,SP Neuropädiatrie,SW,0,facharztbezeichnung23.csv
+2023,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,SW,1,facharztbezeichnung23.csv
+2023,SP Nephrologie in der Kinder- und Jugendmedizin,SP Nephrologie in der Kinder- und Jugendmedizin,SW,0,facharztbezeichnung23.csv
+2023,TG Kinderneonatologie,TG Kinderneonatologie,SW,2,facharztbezeichnung23.csv
+2023,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SW,6,facharztbezeichnung23.csv
+2023,Laboratoriumsmedizin,Laboratoriumsmedizin,SW,3,facharztbezeichnung23.csv
+2023,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SW,1,facharztbezeichnung23.csv
+2023,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SW,2,facharztbezeichnung23.csv
+2023,Neurochirurgie,Neurochirurgie,SW,4,facharztbezeichnung23.csv
+2023,Neurologie,Neurologie,SW,20,facharztbezeichnung23.csv
+2023,Nuklearmedizin,Nuklearmedizin,SW,1,facharztbezeichnung23.csv
+2023,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SW,3,facharztbezeichnung23.csv
+2023,Neuropathologie,Neuropathologie,SW,0,facharztbezeichnung23.csv
+2023,Pathologie,Pathologie,SW,2,facharztbezeichnung23.csv
+2023,Klinische Pharmakologie,Klinische Pharmakologie,SW,0,facharztbezeichnung23.csv
+2023,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SW,4,facharztbezeichnung23.csv
+2023,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SW,15,facharztbezeichnung23.csv
+2023,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SW,6,facharztbezeichnung23.csv
+2023,Radiologie,Radiologie,SW,19,facharztbezeichnung23.csv
+2023,SP Kinderradiologie,SP Kinderradiologie,SW,0,facharztbezeichnung23.csv
+2023,SP Neuroradiologie,SP Neuroradiologie,SW,5,facharztbezeichnung23.csv
+2023,Rechtsmedizin,Rechtsmedizin,SW,0,facharztbezeichnung23.csv
+2023,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SW,1,facharztbezeichnung23.csv
+2023,Strahlentherapie,Strahlentherapie,SW,3,facharztbezeichnung23.csv
+2023,Urologie,Urologie,SW,5,facharztbezeichnung23.csv
+2024,Allgemeinchirurgie,Allgemeinchirurgie,NW,5,facharztbezeichnung24.csv
+2024,Allgemeinmedizin,Allgemeinmedizin,NW,91,facharztbezeichnung24.csv
+2024,Anästhesiologie,Anästhesiologie,NW,59,facharztbezeichnung24.csv
+2024,Arbeitsmedizin,Arbeitsmedizin,NW,11,facharztbezeichnung24.csv
+2024,Augenheilkunde,Augenheilkunde,NW,11,facharztbezeichnung24.csv
+2024,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NW,38,facharztbezeichnung24.csv
+2024,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NW,2,facharztbezeichnung24.csv
+2024,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NW,5,facharztbezeichnung24.csv
+2024,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NW,2,facharztbezeichnung24.csv
+2024,Gefäßchirurgie,Gefäßchirurgie,NW,7,facharztbezeichnung24.csv
+2024,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NW,13,facharztbezeichnung24.csv
+2024,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NW,8,facharztbezeichnung24.csv
+2024,Herzchirurgie,Herzchirurgie,NW,4,facharztbezeichnung24.csv
+2024,Humangenetik,Humangenetik,NW,1,facharztbezeichnung24.csv
+2024,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,NW,0,facharztbezeichnung24.csv
+2024,Innere Medizin,Innere Medizin,NW,107,facharztbezeichnung24.csv
+2024,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NW,5,facharztbezeichnung24.csv
+2024,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NW,0,facharztbezeichnung24.csv
+2024,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NW,12,facharztbezeichnung24.csv
+2024,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NW,4,facharztbezeichnung24.csv
+2024,Innere Medizin und Infektiologie,Innere Medizin und Infektiologie,NW,5,facharztbezeichnung24.csv
+2024,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NW,20,facharztbezeichnung24.csv
+2024,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NW,2,facharztbezeichnung24.csv
+2024,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NW,6,facharztbezeichnung24.csv
+2024,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NW,1,facharztbezeichnung24.csv
+2024,FA Innere Medizin und SP Endokrinologie und Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,NW,1,facharztbezeichnung24.csv
+2024,FA Innere Medizin und SP Hämatologie und Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,NW,0,facharztbezeichnung24.csv
+2024,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,NW,0,facharztbezeichnung24.csv
+2024,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NW,22,facharztbezeichnung24.csv
+2024,SP Neonatologie,SP Neonatologie,NW,4,facharztbezeichnung24.csv
+2024,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NW,0,facharztbezeichnung24.csv
+2024,SP Neuropädiatrie,SP Neuropädiatrie,NW,1,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,NW,2,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,NW,0,facharztbezeichnung24.csv
+2024,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NW,7,facharztbezeichnung24.csv
+2024,Kinderchirurgie,Kinderchirurgie,NW,1,facharztbezeichnung24.csv
+2024,Laboratoriumsmedizin,Laboratoriumsmedizin,NW,2,facharztbezeichnung24.csv
+2024,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NW,2,facharztbezeichnung24.csv
+2024,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NW,4,facharztbezeichnung24.csv
+2024,Neurochirurgie,Neurochirurgie,NW,2,facharztbezeichnung24.csv
+2024,Neurologie,Neurologie,NW,15,facharztbezeichnung24.csv
+2024,Neuropathologie,Neuropathologie,NW,0,facharztbezeichnung24.csv
+2024,Nuklearmedizin,Nuklearmedizin,NW,2,facharztbezeichnung24.csv
+2024,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NW,4,facharztbezeichnung24.csv
+2024,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NW,58,facharztbezeichnung24.csv
+2024,Pathologie,Pathologie,NW,4,facharztbezeichnung24.csv
+2024,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NW,2,facharztbezeichnung24.csv
+2024,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NW,4,facharztbezeichnung24.csv
+2024,"Plastische, Rekonstruktive und Ästhetische Chirurgie","Plastische, Rekonstruktive und Ästhetische Chirurgie",NW,3,facharztbezeichnung24.csv
+2024,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NW,23,facharztbezeichnung24.csv
+2024,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NW,7,facharztbezeichnung24.csv
+2024,Radiologie,Radiologie,NW,26,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugendradiologie,SP Kinder- und Jugendradiologie,NW,2,facharztbezeichnung24.csv
+2024,SP Neuroradiologie,SP Neuroradiologie,NW,4,facharztbezeichnung24.csv
+2024,Rechtsmedizin,Rechtsmedizin,NW,0,facharztbezeichnung24.csv
+2024,Sportmedizin,Sportmedizin,NW,0,facharztbezeichnung24.csv
+2024,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NW,0,facharztbezeichnung24.csv
+2024,Strahlentherapie,Strahlentherapie,NW,3,facharztbezeichnung24.csv
+2024,Thoraxchirurgie,Thoraxchirurgie,NW,2,facharztbezeichnung24.csv
+2024,Transfusionsmedizin,Transfusionsmedizin,NW,0,facharztbezeichnung24.csv
+2024,Urologie,Urologie,NW,11,facharztbezeichnung24.csv
+2024,Viszeralchirurgie,Viszeralchirurgie,NW,14,facharztbezeichnung24.csv
+2024,Allgemeinchirurgie,Allgemeinchirurgie,NB,7,facharztbezeichnung24.csv
+2024,Allgemeinmedizin,Allgemeinmedizin,NB,66,facharztbezeichnung24.csv
+2024,Anästhesiologie,Anästhesiologie,NB,39,facharztbezeichnung24.csv
+2024,Arbeitsmedizin,Arbeitsmedizin,NB,15,facharztbezeichnung24.csv
+2024,Augenheilkunde,Augenheilkunde,NB,9,facharztbezeichnung24.csv
+2024,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,NB,29,facharztbezeichnung24.csv
+2024,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,NB,4,facharztbezeichnung24.csv
+2024,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,NB,2,facharztbezeichnung24.csv
+2024,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,NB,3,facharztbezeichnung24.csv
+2024,Gefäßchirurgie,Gefäßchirurgie,NB,1,facharztbezeichnung24.csv
+2024,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,NB,5,facharztbezeichnung24.csv
+2024,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,NB,8,facharztbezeichnung24.csv
+2024,Herzchirurgie,Herzchirurgie,NB,3,facharztbezeichnung24.csv
+2024,Humangenetik,Humangenetik,NB,3,facharztbezeichnung24.csv
+2024,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,NB,0,facharztbezeichnung24.csv
+2024,Innere Medizin,Innere Medizin,NB,71,facharztbezeichnung24.csv
+2024,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,NB,3,facharztbezeichnung24.csv
+2024,Innere Medizin und Angiologie,Innere Medizin und Angiologie,NB,6,facharztbezeichnung24.csv
+2024,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,NB,12,facharztbezeichnung24.csv
+2024,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,NB,12,facharztbezeichnung24.csv
+2024,Innere Medizin und Infektiologie,Innere Medizin und Infektiologie,NB,1,facharztbezeichnung24.csv
+2024,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,NB,19,facharztbezeichnung24.csv
+2024,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,NB,9,facharztbezeichnung24.csv
+2024,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,NB,5,facharztbezeichnung24.csv
+2024,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,NB,4,facharztbezeichnung24.csv
+2024,FA Innere Medizin und SP Endokrinologie und Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,NB,0,facharztbezeichnung24.csv
+2024,FA Innere Medizin und SP Hämatologie und Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,NB,0,facharztbezeichnung24.csv
+2024,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,NB,1,facharztbezeichnung24.csv
+2024,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,NB,34,facharztbezeichnung24.csv
+2024,SP Neonatologie,SP Neonatologie,NB,2,facharztbezeichnung24.csv
+2024,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,NB,1,facharztbezeichnung24.csv
+2024,SP Neuropädiatrie,SP Neuropädiatrie,NB,5,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,NB,3,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,NB,3,facharztbezeichnung24.csv
+2024,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,NB,5,facharztbezeichnung24.csv
+2024,Kinderchirurgie,Kinderchirurgie,NB,4,facharztbezeichnung24.csv
+2024,Laboratoriumsmedizin,Laboratoriumsmedizin,NB,1,facharztbezeichnung24.csv
+2024,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",NB,0,facharztbezeichnung24.csv
+2024,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,NB,3,facharztbezeichnung24.csv
+2024,Neurochirurgie,Neurochirurgie,NB,3,facharztbezeichnung24.csv
+2024,Neurologie,Neurologie,NB,28,facharztbezeichnung24.csv
+2024,Neuropathologie,Neuropathologie,NB,0,facharztbezeichnung24.csv
+2024,Nuklearmedizin,Nuklearmedizin,NB,2,facharztbezeichnung24.csv
+2024,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,NB,1,facharztbezeichnung24.csv
+2024,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,NB,30,facharztbezeichnung24.csv
+2024,Pathologie,Pathologie,NB,2,facharztbezeichnung24.csv
+2024,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,NB,2,facharztbezeichnung24.csv
+2024,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,NB,3,facharztbezeichnung24.csv
+2024,"Plastische, Rekonstruktive und Ästhetische Chirurgie","Plastische, Rekonstruktive und Ästhetische Chirurgie",NB,0,facharztbezeichnung24.csv
+2024,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,NB,14,facharztbezeichnung24.csv
+2024,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,NB,7,facharztbezeichnung24.csv
+2024,Radiologie,Radiologie,NB,29,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugendradiologie,SP Kinder- und Jugendradiologie,NB,0,facharztbezeichnung24.csv
+2024,SP Neuroradiologie,SP Neuroradiologie,NB,7,facharztbezeichnung24.csv
+2024,Rechtsmedizin,Rechtsmedizin,NB,0,facharztbezeichnung24.csv
+2024,Sportmedizin,Sportmedizin,NB,0,facharztbezeichnung24.csv
+2024,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",NB,0,facharztbezeichnung24.csv
+2024,Strahlentherapie,Strahlentherapie,NB,8,facharztbezeichnung24.csv
+2024,Thoraxchirurgie,Thoraxchirurgie,NB,4,facharztbezeichnung24.csv
+2024,Transfusionsmedizin,Transfusionsmedizin,NB,2,facharztbezeichnung24.csv
+2024,Urologie,Urologie,NB,8,facharztbezeichnung24.csv
+2024,Viszeralchirurgie,Viszeralchirurgie,NB,11,facharztbezeichnung24.csv
+2024,Allgemeinchirurgie,Allgemeinchirurgie,SB,1,facharztbezeichnung24.csv
+2024,Allgemeinmedizin,Allgemeinmedizin,SB,73,facharztbezeichnung24.csv
+2024,Anästhesiologie,Anästhesiologie,SB,44,facharztbezeichnung24.csv
+2024,Arbeitsmedizin,Arbeitsmedizin,SB,4,facharztbezeichnung24.csv
+2024,Augenheilkunde,Augenheilkunde,SB,11,facharztbezeichnung24.csv
+2024,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SB,23,facharztbezeichnung24.csv
+2024,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SB,0,facharztbezeichnung24.csv
+2024,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SB,1,facharztbezeichnung24.csv
+2024,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SB,3,facharztbezeichnung24.csv
+2024,Gefäßchirurgie,Gefäßchirurgie,SB,0,facharztbezeichnung24.csv
+2024,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SB,3,facharztbezeichnung24.csv
+2024,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SB,6,facharztbezeichnung24.csv
+2024,Herzchirurgie,Herzchirurgie,SB,2,facharztbezeichnung24.csv
+2024,Humangenetik,Humangenetik,SB,2,facharztbezeichnung24.csv
+2024,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,SB,3,facharztbezeichnung24.csv
+2024,Innere Medizin,Innere Medizin,SB,78,facharztbezeichnung24.csv
+2024,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SB,0,facharztbezeichnung24.csv
+2024,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SB,1,facharztbezeichnung24.csv
+2024,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SB,4,facharztbezeichnung24.csv
+2024,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SB,6,facharztbezeichnung24.csv
+2024,Innere Medizin und Infektiologie,Innere Medizin und Infektiologie,SB,2,facharztbezeichnung24.csv
+2024,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SB,20,facharztbezeichnung24.csv
+2024,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SB,4,facharztbezeichnung24.csv
+2024,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SB,5,facharztbezeichnung24.csv
+2024,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SB,1,facharztbezeichnung24.csv
+2024,FA Innere Medizin und SP Endokrinologie und Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,SB,0,facharztbezeichnung24.csv
+2024,FA Innere Medizin und SP Hämatologie und Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,SB,1,facharztbezeichnung24.csv
+2024,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,SB,1,facharztbezeichnung24.csv
+2024,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SB,24,facharztbezeichnung24.csv
+2024,SP Neonatologie,SP Neonatologie,SB,4,facharztbezeichnung24.csv
+2024,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SB,0,facharztbezeichnung24.csv
+2024,SP Neuropädiatrie,SP Neuropädiatrie,SB,4,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,SB,0,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,SB,5,facharztbezeichnung24.csv
+2024,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SB,7,facharztbezeichnung24.csv
+2024,Kinderchirurgie,Kinderchirurgie,SB,0,facharztbezeichnung24.csv
+2024,Laboratoriumsmedizin,Laboratoriumsmedizin,SB,0,facharztbezeichnung24.csv
+2024,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SB,2,facharztbezeichnung24.csv
+2024,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SB,1,facharztbezeichnung24.csv
+2024,Neurochirurgie,Neurochirurgie,SB,2,facharztbezeichnung24.csv
+2024,Neurologie,Neurologie,SB,31,facharztbezeichnung24.csv
+2024,Neuropathologie,Neuropathologie,SB,1,facharztbezeichnung24.csv
+2024,Nuklearmedizin,Nuklearmedizin,SB,2,facharztbezeichnung24.csv
+2024,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SB,2,facharztbezeichnung24.csv
+2024,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SB,19,facharztbezeichnung24.csv
+2024,Pathologie,Pathologie,SB,1,facharztbezeichnung24.csv
+2024,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SB,1,facharztbezeichnung24.csv
+2024,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SB,2,facharztbezeichnung24.csv
+2024,"Plastische, Rekonstruktive und Ästhetische Chirurgie","Plastische, Rekonstruktive und Ästhetische Chirurgie",SB,1,facharztbezeichnung24.csv
+2024,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SB,25,facharztbezeichnung24.csv
+2024,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SB,13,facharztbezeichnung24.csv
+2024,Radiologie,Radiologie,SB,21,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugendradiologie,SP Kinder- und Jugendradiologie,SB,2,facharztbezeichnung24.csv
+2024,SP Neuroradiologie,SP Neuroradiologie,SB,2,facharztbezeichnung24.csv
+2024,Rechtsmedizin,Rechtsmedizin,SB,1,facharztbezeichnung24.csv
+2024,Sportmedizin,Sportmedizin,SB,1,facharztbezeichnung24.csv
+2024,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SB,0,facharztbezeichnung24.csv
+2024,Strahlentherapie,Strahlentherapie,SB,5,facharztbezeichnung24.csv
+2024,Thoraxchirurgie,Thoraxchirurgie,SB,0,facharztbezeichnung24.csv
+2024,Transfusionsmedizin,Transfusionsmedizin,SB,2,facharztbezeichnung24.csv
+2024,Urologie,Urologie,SB,6,facharztbezeichnung24.csv
+2024,Viszeralchirurgie,Viszeralchirurgie,SB,7,facharztbezeichnung24.csv
+2024,Allgemeinchirurgie,Allgemeinchirurgie,SW,11,facharztbezeichnung24.csv
+2024,Allgemeinmedizin,Allgemeinmedizin,SW,74,facharztbezeichnung24.csv
+2024,Anästhesiologie,Anästhesiologie,SW,45,facharztbezeichnung24.csv
+2024,Arbeitsmedizin,Arbeitsmedizin,SW,10,facharztbezeichnung24.csv
+2024,Augenheilkunde,Augenheilkunde,SW,6,facharztbezeichnung24.csv
+2024,Frauenheilkunde und Geburtshilfe,Frauenheilkunde und Geburtshilfe,SW,15,facharztbezeichnung24.csv
+2024,SP Gynäkologische Endokrinologie und Reproduktionsmedizin,SP Gynäkologische Endokrinologie u. Reproduktionsmedizin,SW,1,facharztbezeichnung24.csv
+2024,SP Gynäkologische Onkologie,SP Gynäkologische Onkologie,SW,4,facharztbezeichnung24.csv
+2024,SP Spezielle Geburtshilfe und Perinatalmedizin,SP Spezielle Geburtshilfe und Perinatalmedizin,SW,6,facharztbezeichnung24.csv
+2024,Gefäßchirurgie,Gefäßchirurgie,SW,2,facharztbezeichnung24.csv
+2024,Hals-Nasen-Ohrenheilkunde,Hals-Nasen-Ohrenheilkunde,SW,8,facharztbezeichnung24.csv
+2024,Haut- und Geschlechtskrankheiten,Haut- und Geschlechtskrankheiten,SW,13,facharztbezeichnung24.csv
+2024,Herzchirurgie,Herzchirurgie,SW,0,facharztbezeichnung24.csv
+2024,Humangenetik,Humangenetik,SW,3,facharztbezeichnung24.csv
+2024,Hygiene und Umweltmedizin,Hygiene und Umweltmedizin,SW,0,facharztbezeichnung24.csv
+2024,Innere Medizin,Innere Medizin,SW,36,facharztbezeichnung24.csv
+2024,Innere Medizin u. Endokrinologie u. Diabetologie,Innere Medizin u. Endokrinologie u. Diabetologie,SW,2,facharztbezeichnung24.csv
+2024,Innere Medizin und Angiologie,Innere Medizin und Angiologie,SW,1,facharztbezeichnung24.csv
+2024,Innere Medizin und Gastroenterologie,Innere Medizin und Gastroenterologie,SW,5,facharztbezeichnung24.csv
+2024,Innere Medizin und Hämatologie und Onkologie,Innere Medizin und Hämatologie und Onkologie,SW,2,facharztbezeichnung24.csv
+2024,Innere Medizin und Infektiologie,Innere Medizin und Infektiologie,SW,0,facharztbezeichnung24.csv
+2024,Innere Medizin und Kardiologie,Innere Medizin und Kardiologie,SW,16,facharztbezeichnung24.csv
+2024,Innere Medizin und Nephrologie,Innere Medizin und Nephrologie,SW,1,facharztbezeichnung24.csv
+2024,Innere Medizin und Pneumologie,Innere Medizin und Pneumologie,SW,2,facharztbezeichnung24.csv
+2024,Innere Medizin und Rheumatologie,Innere Medizin und Rheumatologie,SW,1,facharztbezeichnung24.csv
+2024,FA Innere Medizin und SP Endokrinologie und Diabetologie,Innere Medizin u. SP Endokrinologie u. Diabetologie,SW,1,facharztbezeichnung24.csv
+2024,FA Innere Medizin und SP Hämatologie und Onkologie,Innere Medizin und SP Hämatologie u. Onkologie,SW,0,facharztbezeichnung24.csv
+2024,Kinder- und Jugendchirurgie,Kinder- und Jugendchirurgie,SW,2,facharztbezeichnung24.csv
+2024,Kinder- und Jugendmedizin,Kinder- und Jugendmedizin,SW,28,facharztbezeichnung24.csv
+2024,SP Neonatologie,SP Neonatologie,SW,1,facharztbezeichnung24.csv
+2024,SP Kinder-Hämatologie und -Onkologie,SP Kinder-Hämatologie und -Onkologie,SW,0,facharztbezeichnung24.csv
+2024,SP Neuropädiatrie,SP Neuropädiatrie,SW,3,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugend-Hämatologie und -Onkologie,SP Kinder- und Jugend-Hämatologie und -Onkologie,SW,2,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugend-Kardiologie,SP Kinder- und Jugend-Kardiologie,SW,0,facharztbezeichnung24.csv
+2024,Kinder- und Jugendpsychiatrie u. -psychotherapie,Kinder- und Jugendpsychiatrie u. -psychotherapie,SW,5,facharztbezeichnung24.csv
+2024,Kinderchirurgie,Kinderchirurgie,SW,3,facharztbezeichnung24.csv
+2024,Laboratoriumsmedizin,Laboratoriumsmedizin,SW,2,facharztbezeichnung24.csv
+2024,"Mikrobiologie, Virologie u. Infektionsepidemiologie","Mikrobiologie, Virologie u. Infektionsepidemiologie",SW,3,facharztbezeichnung24.csv
+2024,Mund-Kiefer-Gesichtschirurgie,Mund-Kiefer-Gesichtschirurgie,SW,1,facharztbezeichnung24.csv
+2024,Neurochirurgie,Neurochirurgie,SW,4,facharztbezeichnung24.csv
+2024,Neurologie,Neurologie,SW,19,facharztbezeichnung24.csv
+2024,Neuropathologie,Neuropathologie,SW,0,facharztbezeichnung24.csv
+2024,Nuklearmedizin,Nuklearmedizin,SW,2,facharztbezeichnung24.csv
+2024,Öffentliches Gesundheitswesen,Öffentliches Gesundheitswesen,SW,1,facharztbezeichnung24.csv
+2024,Orthopädie und Unfallchirurgie,Orthopädie und Unfallchirurgie,SW,26,facharztbezeichnung24.csv
+2024,Pathologie,Pathologie,SW,3,facharztbezeichnung24.csv
+2024,Physikalische und Rehabilitative Medizin,Physikalische und Rehabilitative Medizin,SW,2,facharztbezeichnung24.csv
+2024,Plastische und Ästhetische Chirurgie,Plastische und Ästhetische Chirurgie,SW,1,facharztbezeichnung24.csv
+2024,"Plastische, Rekonstruktive und Ästhetische Chirurgie","Plastische, Rekonstruktive und Ästhetische Chirurgie",SW,2,facharztbezeichnung24.csv
+2024,Psychiatrie und Psychotherapie,Psychiatrie und Psychotherapie,SW,14,facharztbezeichnung24.csv
+2024,Psychosomatische Medizin und Psychotherapie,Psychosomatische Medizin und Psychotherapie,SW,5,facharztbezeichnung24.csv
+2024,Radiologie,Radiologie,SW,17,facharztbezeichnung24.csv
+2024,SP Kinder- und Jugendradiologie,SP Kinder- und Jugendradiologie,SW,0,facharztbezeichnung24.csv
+2024,SP Neuroradiologie,SP Neuroradiologie,SW,1,facharztbezeichnung24.csv
+2024,Rechtsmedizin,Rechtsmedizin,SW,1,facharztbezeichnung24.csv
+2024,Sportmedizin,Sportmedizin,SW,0,facharztbezeichnung24.csv
+2024,"Sprach-, Stimm- und kindliche Hörstörungen","Sprach-, Stimm- und kindliche Hörstörungen",SW,1,facharztbezeichnung24.csv
+2024,Strahlentherapie,Strahlentherapie,SW,2,facharztbezeichnung24.csv
+2024,Thoraxchirurgie,Thoraxchirurgie,SW,2,facharztbezeichnung24.csv
+2024,Transfusionsmedizin,Transfusionsmedizin,SW,1,facharztbezeichnung24.csv
+2024,Urologie,Urologie,SW,12,facharztbezeichnung24.csv
+2024,Viszeralchirurgie,Viszeralchirurgie,SW,7,facharztbezeichnung24.csv

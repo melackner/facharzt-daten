@@ -1,0 +1,14 @@
+# Ignore original/raw data (keep out of git)
+data/raw/
+
+# Processed data (optionally keep in repo)
+# data/processed/
+
+# Python / notebook artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+Desktop.ini
