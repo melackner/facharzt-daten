@@ -16,4 +16,4 @@ Desktop.ini
 site/index.html
 node_modules/
 
-tableau-project/test-results/*
+test-results/*
