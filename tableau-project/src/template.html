@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ärztekammer BW · Facharztdaten</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #f3f4f6;
+      --card: #ffffff;
+      --accent: #10b981;
+      --accent-light: #d1fae5;
+      --border: #e5e7eb;
+      --border-accent: #d1fae5;
+      --text: #111111;
+      --muted: #6b7280;
+      --neg: #ef4444;
+      --c-nw: #10b981;
+      --c-sw: #34d399;
+      --c-nb: #6ee7b7;
+      --c-sb: #a7f3d0;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: var(--text); font-size: 14px; line-height: 1.5; }
+    a { color: var(--accent); }
+
+    /* Header */
+    header { background: var(--card); border-bottom: 1px solid var(--border); padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+    .site-title { font-weight: 700; font-size: 16px; }
+    .site-subtitle { font-size: 11px; color: var(--muted); }
+    .tabs { display: flex; gap: 6px; }
+    .tab { padding: 6px 16px; border-radius: 20px; font-size: 12px; font-weight: 600; cursor: pointer; border: 1px solid var(--border); background: var(--bg); color: var(--muted); transition: all .15s; }
+    .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .tab:hover:not(.active) { border-color: var(--accent); color: var(--accent); }
+
+    /* Main layout */
+    main { max-width: 1280px; margin: 0 auto; padding: 20px 24px; }
+
+    /* KPI row */
+    .kpi-row { display: grid; grid-template-columns: 1fr 1fr 1.5fr 1.5fr; gap: 14px; margin-bottom: 16px; }
+    .kpi-card { background: var(--card); border: 1px solid var(--border-accent); border-radius: 10px; padding: 14px 16px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+    .kpi-label { font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #065f46; margin-bottom: 6px; }
+    .kpi-value { font-size: 28px; font-weight: 700; line-height: 1; }
+    .kpi-change { font-size: 11px; margin-top: 4px; }
+    .kpi-change.up { color: var(--accent); }
+    .kpi-change.down { color: var(--neg); }
+    .kpi-change.same { color: var(--muted); }
+
+    /* Mini bar chart (Top 3) */
+    .mini-bars { display: flex; flex-direction: column; gap: 5px; }
+    .mini-bar-row { display: flex; align-items: center; gap: 6px; font-size: 10px; }
+    .mini-bar-label { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text); }
+    .mini-bar-track { width: 80px; background: var(--accent-light); border-radius: 2px; height: 6px; flex-shrink: 0; }
+    .mini-bar-fill { background: var(--accent); height: 6px; border-radius: 2px; transition: width .3s; }
+    .mini-bar-count { width: 28px; text-align: right; color: var(--accent); font-weight: 600; }
+
+    /* Chamber bar chart */
+    .chamber-bars { display: flex; align-items: flex-end; gap: 10px; height: 70px; padding: 0 4px; }
+    .chamber-col { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+    .chamber-col-bar { width: 100%; border-radius: 3px 3px 0 0; transition: height .3s; }
+    .chamber-col-label { font-size: 9px; color: var(--muted); }
+    .chamber-col-count { font-size: 9px; font-weight: 600; }
+
+    /* Filter bar */
+    .filter-bar { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 14px; display: flex; gap: 10px; align-items: center; box-shadow: 0 1px 3px rgba(0,0,0,.04); }
+    .filter-bar input, .filter-bar select { background: #f9fafb; border: 1px solid #d1d5db; border-radius: 6px; padding: 7px 10px; font-size: 12px; color: var(--text); outline: none; }
+    .filter-bar input { flex: 2; }
+    .filter-bar input:focus, .filter-bar select:focus { border-color: var(--accent); }
+    .filter-bar select { min-width: 130px; }
+
+    /* Chart section */
+    .chart-section { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,.04); }
+    .section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .section-title { font-weight: 600; font-size: 14px; }
+    .section-sub { font-size: 11px; color: var(--muted); margin-top: 1px; }
+    .chart-type-btns { display: flex; gap: 5px; }
+    .chart-type-btn { padding: 4px 10px; border-radius: 4px; font-size: 11px; cursor: pointer; border: 1px solid var(--border); background: var(--bg); color: var(--muted); }
+    .chart-type-btn.active { background: var(--accent-light); color: #065f46; border-color: var(--accent); }
+    #trend-chart { max-height: 280px; }
+
+    /* Table section */
+    .table-section { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.04); }
+    .table-actions { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .table-info { font-size: 11px; color: var(--muted); }
+    .btn-export { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 5px 12px; font-size: 11px; cursor: pointer; color: var(--text); }
+    .btn-export:hover { border-color: var(--accent); color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    thead tr { border-bottom: 2px solid var(--accent-light); }
+    th { padding: 6px 10px; text-align: left; font-size: 10px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #065f46; cursor: pointer; white-space: nowrap; user-select: none; }
+    th:hover { color: var(--accent); }
+    th.sort-asc::after { content: " ▲"; }
+    th.sort-desc::after { content: " ▼"; }
+    td { padding: 6px 10px; border-bottom: 1px solid #f3f4f6; }
+    tr:nth-child(even) td { background: #f9fffe; }
+    .trend-up { color: var(--accent); }
+    .trend-down { color: var(--neg); }
+    .trend-same { color: var(--muted); }
+    .pagination { display: flex; gap: 6px; justify-content: flex-end; margin-top: 12px; align-items: center; font-size: 12px; color: var(--muted); }
+    .page-btn { padding: 4px 10px; border: 1px solid var(--border); border-radius: 4px; cursor: pointer; background: var(--card); }
+    .page-btn:disabled { opacity: .4; cursor: default; }
+    .page-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="site-title">Ärztekammer Baden-Württemberg</div>
+    <div class="site-subtitle">Facharztdaten 2019–2024</div>
+  </div>
+  <div class="tabs">
+    <button class="tab active" data-tab="facharzt" id="tab-facharzt">Facharztbezeichnungen</button>
+    <button class="tab" data-tab="zusatz" id="tab-zusatz">Zusatzbezeichnungen</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- KPI row -->
+  <div class="kpi-row">
+    <div class="kpi-card" id="kpi-total">
+      <div class="kpi-label">Gesamt <span id="kpi-year-label"></span></div>
+      <div class="kpi-value" id="kpi-total-value">—</div>
+      <div class="kpi-change" id="kpi-change">—</div>
+    </div>
+    <div class="kpi-card" id="kpi-count">
+      <div class="kpi-label">Bezeichnungen</div>
+      <div class="kpi-value" id="kpi-count-value">—</div>
+      <div class="kpi-change" style="color:var(--muted)">Fachrichtungen erfasst</div>
+    </div>
+    <div class="kpi-card" id="kpi-top3">
+      <div class="kpi-label">Top 3 <span id="kpi-top3-year"></span></div>
+      <div class="mini-bars" id="mini-bars"></div>
+    </div>
+    <div class="kpi-card" id="kpi-chambers">
+      <div class="kpi-label">Kammervergleich <span id="kpi-chambers-year"></span></div>
+      <div class="chamber-bars" id="chamber-bars"></div>
+    </div>
+  </div>
+
+  <!-- Filter bar -->
+  <div class="filter-bar">
+    <input type="text" id="search-input" placeholder="🔍 Bezeichnung suchen…" aria-label="Bezeichnung suchen">
+    <select id="chamber-select" aria-label="Kammer auswählen">
+      <option value="alle">Alle Kammern</option>
+      <option value="NW">Nordwürttemberg (NW)</option>
+      <option value="SW">Südwürttemberg (SW)</option>
+      <option value="NB">Nordbaden (NB)</option>
+      <option value="SB">Südbaden (SB)</option>
+    </select>
+    <select id="year-select" aria-label="Jahr auswählen">
+      <option value="2024">2024</option>
+      <option value="2023">2023</option>
+      <option value="2022">2022</option>
+      <option value="2021">2021</option>
+      <option value="2020">2020</option>
+      <option value="2019">2019</option>
+    </select>
+  </div>
+
+  <!-- Main trend chart -->
+  <div class="chart-section">
+    <div class="section-header">
+      <div>
+        <div class="section-title">Entwicklung über Zeit</div>
+        <div class="section-sub" id="chart-sub">Alle Bezeichnungen · Alle Kammern · 2019–2024</div>
+      </div>
+      <div class="chart-type-btns">
+        <button class="chart-type-btn active" data-type="line" id="btn-line">Liniendiagramm</button>
+        <button class="chart-type-btn" data-type="bar" id="btn-bar">Balkendiagramm</button>
+      </div>
+    </div>
+    <canvas id="trend-chart" aria-label="Trendchart" role="img"></canvas>
+  </div>
+
+  <!-- Data table -->
+  <div class="table-section">
+    <div class="table-actions">
+      <div class="table-info" id="table-info">— Einträge</div>
+      <button class="btn-export" id="btn-export">CSV herunterladen ↓</button>
+    </div>
+    <table id="data-table" aria-label="Detailtabelle">
+      <thead id="table-head"></thead>
+      <tbody id="table-body"></tbody>
+    </table>
+    <div class="pagination" id="pagination"></div>
+  </div>
+
+</main>
+
+<script>const DATA = __DATA__;</script>
+<script>
+__JS__
+</script>
+
+</body>
+</html>
