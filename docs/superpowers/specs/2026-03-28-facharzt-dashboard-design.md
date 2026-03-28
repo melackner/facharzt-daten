@@ -118,6 +118,29 @@ CSVs (processed/)
 
 ---
 
+## Tests
+
+### Build-Skript (`build_site.py`)
+- **Unit-Tests** (pytest): CSV-Parsing, JSON-Einbettung, korrekte Ausgabe bei Randfällen (leere Kammer, fehlende Jahre, Sonderzeichen in Bezeichnungsnamen)
+
+### Frontend-Logik (Vanilla JS)
+- **Unit-Tests** (Vitest oder Jest mit jsdom): Filterlogik, Suchfunktion, CSV-Export-Generierung, Tab-Wechsel, Trendpfeil-Berechnung
+
+### End-to-End / UI-Tests (Playwright)
+- Dashboard lädt und zeigt KPI-Kacheln
+- Tab-Wechsel zwischen Facharzt- und Zusatzbezeichnungen
+- Suchfeld filtert Tabelle und Chart korrekt
+- Kammer-Dropdown filtert Ergebnisse
+- Jahres-Dropdown filtert Ergebnisse
+- CSV-Export lädt Datei herunter
+- Tabellensortierung funktioniert
+- Trendpfeile korrekt (▲ bei Zunahme, ▼ bei Abnahme)
+- Paginierung (weiterblättern, Einträge zählen)
+
+Playwright-Tests laufen gegen die generierte `index.html` (lokal via `file://` oder kleinem HTTP-Server).
+
+---
+
 ## Nicht im Scope
 
 - Authentifizierung / Login
