@@ -157,3 +157,63 @@ def test_build_payload_structure(monkeypatch):
     assert payload["chambers"] == ["NW", "SW", "NB", "SB"]
     assert isinstance(payload["facharzt"], list)
     assert isinstance(payload["zusatz"], list)
+
+
+def test_bundle_js_strips_export_keyword(tmp_path):
+    from build_site import bundle_js
+    js1 = tmp_path / "a.js"
+    js2 = tmp_path / "b.js"
+    js1.write_text("export function foo() { return 1; }\n", encoding="utf-8")
+    js2.write_text("export function bar() { return 2; }\n", encoding="utf-8")
+    result = bundle_js([js1, js2])
+    assert "export " not in result
+    assert "function foo()" in result
+    assert "function bar()" in result
+
+
+def test_build_site_html_replaces_data_placeholder(tmp_path):
+    from build_site import build_site_html
+    template = tmp_path / "template.html"
+    template.write_text(
+        "<html><script>const DATA = __DATA__;</script><script>__JS__</script></html>",
+        encoding="utf-8",
+    )
+    output = tmp_path / "index.html"
+    payload = {"facharzt": [], "zusatz": [], "years": [2024], "chambers": ["NW"]}
+    build_site_html(payload, "function init(){}", template, output)
+    content = output.read_text(encoding="utf-8")
+    assert "__DATA__" not in content
+    assert "__JS__" not in content
+    assert '"years": [2024]' in content
+    assert "function init(){}" in content
+
+
+def test_build_site_html_creates_output_dir(tmp_path):
+    from build_site import build_site_html
+    template = tmp_path / "template.html"
+    template.write_text(
+        "<html><script>const DATA = __DATA__;</script><script>__JS__</script></html>",
+        encoding="utf-8",
+    )
+    output = tmp_path / "subdir" / "index.html"
+    build_site_html({}, "// js", template, output)
+    assert output.exists()
+
+
+def test_build_site_html_embeds_valid_json(tmp_path):
+    import json as jsonlib
+    from build_site import build_site_html
+    template = tmp_path / "template.html"
+    template.write_text(
+        "<script>const DATA = __DATA__;</script><script>__JS__</script>",
+        encoding="utf-8",
+    )
+    output = tmp_path / "index.html"
+    payload = {"facharzt": [{"name": "Müller & Söhne", "chamber": "NW"}], "zusatz": [], "years": [], "chambers": []}
+    build_site_html(payload, "", template, output)
+    content = output.read_text(encoding="utf-8")
+    import re
+    m = re.search(r'const DATA = (.+?);', content, re.DOTALL)
+    assert m is not None
+    parsed = jsonlib.loads(m.group(1))
+    assert parsed["facharzt"][0]["name"] == "Müller & Söhne"

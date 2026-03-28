@@ -87,5 +87,32 @@ def build_payload(facharzt_rows, zusatz_rows):
     }
 
 
+def bundle_js(js_files=JS_FILES):
+    """Concatenate JS source files, stripping 'export ' prefixes."""
+    parts = []
+    for path in js_files:
+        code = path.read_text(encoding="utf-8")
+        code = re.sub(r'\bexport\s+(?:default\s+)?', '', code)
+        parts.append(f"// --- {path.name} ---\n{code}")
+    return "\n".join(parts)
+
+
+def build_site_html(payload, js_bundle, template_path=TEMPLATE_PATH, output_path=OUTPUT_PATH):
+    html = template_path.read_text(encoding="utf-8")
+    json_str = json.dumps(payload, ensure_ascii=False)
+    html = html.replace("__DATA__", json_str)
+    html = html.replace("__JS__", js_bundle)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(html, encoding="utf-8")
+
+
 if __name__ == "__main__":
-    pass  # filled in later tasks
+    print("Loading data…")
+    facharzt = load_facharzt_data()
+    zusatz = load_zusatz_data()
+    print(f"  Facharzt rows: {len(facharzt)}")
+    print(f"  Zusatz rows:   {len(zusatz)}")
+    payload = build_payload(facharzt, zusatz)
+    js_bundle = bundle_js()
+    build_site_html(payload, js_bundle)
+    print(f"Site built → {OUTPUT_PATH}")
