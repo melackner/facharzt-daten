@@ -12,3 +12,6 @@ __pycache__/
 # OS files
 Thumbs.db
 Desktop.ini
+
+site/index.html
+node_modules/
