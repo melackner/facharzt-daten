@@ -92,7 +92,7 @@ def bundle_js(js_files=JS_FILES):
     parts = []
     for path in js_files:
         code = path.read_text(encoding="utf-8")
-        code = re.sub(r'\bexport\s+(?:default\s+)?', '', code)
+        code = re.sub(r'\bexport[ \t]+(?:default[ \t]+)?', '', code)
         parts.append(f"// --- {path.name} ---\n{code}")
     return "\n".join(parts)
 
